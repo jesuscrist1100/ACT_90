@@ -1,0 +1,42 @@
+;;==== Open pcb
+if working$ = "work_normal_net" then
+	setnewfile@
+	setopenfile@ workfile$
+	!include "C:\ACT_60\Scr(main)\dbname.scr"
+elseif working$ = "org_normal_net" then
+	setnewfile@
+	setopenfile@ orgfile$
+	!include "C:\ACT_60\Scr(main)\dbname.scr"
+elseif working$ = "error_capture" then
+	setnewfile@
+	setopenfile@ workfile$
+	!include "C:\ACT_60\Scr(main)\dbname.scr"
+elseif working$ = "work_error_capture" then
+	setnewfile@
+	setopenfile@ workfile$
+	!include "C:\ACT_60\Scr(main)\dbname.scr"
+elseif working$ = "mg_error_capture" then
+	setnewfile@
+	setopenfile@ workfile$
+	!include "C:\ACT_60\Scr(main)\dbname.scr"
+elseif working$ = "layer_pcb_work" then
+	setnewfile@
+	setopenfile@ workfile$
+elseif working$ = "layer_pcb_org" then
+	setnewfile@
+	setopenfile@ orgfile$
+elseif working$ = "layer_pcb_one_work" then
+	layer_pcb$ = db_dir$ + layer$ + ".pcb"
+	setnewfile@
+	setopenfile@ layer_pcb$
+elseif working$ = "layer_pcb_one_org" then
+	layer_pcb$ = db_dir$ + "org" + layer$ + ".pcb"
+	setnewfile@
+	setopenfile@ layer_pcb$
+elseif working$ = "merge_pcb_work" then
+	setnewfile@
+	setopenfile@ workfile$
+elseif working$ = "merge_pcb_org" then
+	setnewfile@
+	setopenfile@ orgfile$
+end if

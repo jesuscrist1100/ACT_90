@@ -1,0 +1,15 @@
+;;== DELETE DATA
+error_first_name$ = db_dir$ + "netlist.err"
+kill_text$ = db_dir$ + "OtherSegList.txt"
+kill_text1$ = db_dir$ + "ThisSegList.txt"
+
+if delete_pro$ = "import" then
+	kill import_net_name$
+	kill error_first_name$
+elseif delete_pro$ = "all_trash" then
+	kill kill_text$
+	kill kill_text1$
+	kill net_workfile$
+	kill merged_net_workfile$
+	kill check_mg_pt$
+end if

@@ -1,0 +1,209 @@
+;;== Net check
+;;== Inithalize
+!include "c:\act_60\scr(main)\company_file_load.scr"
+net_list_checker% = 1
+net_check_folder$ = "C:\ACT_90\netcheck\" + company_name$ + "\"
+mkdir net_check_folder$
+
+orgfile$ = "c:\1"
+workfile$ = "c:\1"
+openform #1,60,5, "Data 위치", character, ok
+	addform #1,2,1,"원    본 File",getopenfilename, orgfile$,"*.*"
+	addform #1,2,2,"작 업 본 File",getopenfilename, workfile$,"*.*"
+displayform #1
+deleteform #1
+
+orgfile$ = lcase$(orgfile$)
+len% = len (orgfile$)
+ok% = 1
+for i% = 1 to len%
+	j$ = mid$ (orgfile$, i%, 1)
+	if j$ = "\" then
+		dir_end% = i%
+		to_start% = i% + 1
+	elseif j$ = "." then
+		comma% = i%
+		to_end% = comma% - to_start%
+	end if
+next
+db_dir$ = left$ (orgfile$, dir_end%)
+model$ = mid$ (orgfile$, to_start%, to_end%)
+model_name$ = ucase$(model$)
+pcb_name$ = right$(workfile$,3)
+net_orgfile$ = net_check_folder$ + model_name$ + "." + pcb_name$
+
+workfile$ = lcase$(workfile$)
+len% = len (workfile$)
+ok% = 1
+for i% = 1 to len%
+	j$ = mid$ (workfile$, i%, 1)
+	if j$ = "\" then
+		dir_end% = i%
+		to_start% = i% + 1
+	elseif j$ = "." then
+		comma% = i%
+		to_end% = comma% - to_start%
+	end if
+next
+db_dir$ = left$ (workfile$, dir_end%)
+model$ = mid$ (workfile$, to_start%, to_end%)
+model_name$ = ucase$(model$)
+pcb_name$ = right$(workfile$,3)
+net_workfile$ = net_check_folder$ + model_name$ + "." + pcb_name$
+
+;;=== DATA CONFIRM
+working$ = "work_normal_net"
+!include "load_pcb.scr"
+
+setsaveasfile@ net_workfile$
+workfile$ = net_workfile$
+
+!include "C:\ACT_60\Scr(main)\inithalize.scr"
+!include "C:\ACT_60\Scr(main)\dbname.scr"
+overunder_q$ = "0.09"
+outline_mindist$ = "0.20"
+
+messege$ = "최소회로:(HOZ=0.09, 1OZ=0.14, 2OZ=0.2 3,4OZ=0.39)"
+openform #1,55,6, "모델명 & 최소회로", character, ok
+	addform #1,1,0, "모 델 명 : ", Input, model_name$
+	addform #1,1,1, "최소회로 : ", Input, overunder_q$,7
+ 	addform #1,1,2, messege$, Print
+	addform #1,1,4, "외형선에서 최소거리 : ", Input, outline_mindist$,7
+displayform #1
+deleteform #1
+
+model_name$ = ucase$ (model_name$)
+overunder_q# = val(overunder_q$)
+outline_mindist# = val(outline_mindist$)
+
+!include "C:\ACT_60\Scr(main)\day.scr"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\board_attrib.scr"
+!include "C:\ACT_60\Scr(main)\dimension_layup.scr"
+!include "C:\ACT_60\Scr(main)\layercontrol.scr"
+!include "c:\act_60\scr(main)\cam_info_create.scr"
+!include "c:\act_60\scr(main)\check_pcb_size.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_load.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_create.scr"
+
+!include "composite_id_counter.scr"
+!include "drill_export.scr"
+;;	!include "delete_trash_layer.scr"
+
+!include "C:\ACT_60\Scr(main)\drl_info.scr"
+!include "drill_share.scr"
+!include "C:\ACT_60\Scr(main)\composite.scr"
+!include "save_pcb.scr
+
+;;!include "check_outline_min_dist.scr"
+
+working$ = "layer_pcb_work"
+!include "save_layer_pcb.scr"
+
+working$ = "layer_pcb_one_work"
+!include "composite_to_layer.scr"
+working$ = "merge_pcb_work"
+!include "merge_pcb.scr"
+aptable_compress@
+update_dcodebar@
+
+working$ = "work_normal_net"
+
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layercontrol.scr"
+!include "layer_type.scr"
+!include "C:\ACT_60\Scr(main)\netlist_extract.scr"
+!include "save_pcb.scr"
+
+;;=== CREATING ORG FILE NET
+working$ = "org_normal_net"
+
+!include "load_pcb.scr"
+setsaveasfile@ net_orgfile$
+orgfile$ = net_orgfile$
+
+!include "C:\ACT_60\Scr(main)\inithalize.scr"
+
+!include "C:\ACT_60\Scr(main)\dbname.scr"
+
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layercontrol.scr"
+!include "c:\act_60\scr(main)\cam_info_create.scr"
+!include "c:\act_60\scr(main)\check_pcb_size.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_load.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_create.scr"
+
+!include "delete_drill_layer.scr"
+!include "remove_out_contour.scr"
+!include "drill_input.scr"
+!include "C:\ACT_60\Scr(main)\drl_info.scr"
+
+!include "drill_share.scr"
+!include "C:\ACT_60\Scr(main)\composite.scr"
+!include "save_pcb.scr
+
+working$ = "layer_pcb_org"
+!include "save_layer_pcb.scr"
+
+working$ = "layer_pcb_one_org"
+!include "composite_to_layer.scr"
+
+working$ = "merge_pcb_org"
+!include "merge_pcb.scr"
+
+aptable_compress@
+update_dcodebar@
+
+working$ = "org_normal_net"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layercontrol.scr"
+
+!include "layer_type.scr"
+!include "C:\ACT_60\Scr(main)\netlist_extract.scr"
+!include "export_net.scr"
+!include "save_pcb.scr"
+
+!include "check_minwidth.scr"
+
+;;=== NET ERROR REPORT
+working$ = "error_capture"
+!include "load_pcb.scr"
+!include "compare_net.scr"
+!include "save_pcb.scr"
+
+delete_pro$ = "import"
+!include "delete.scr"
+
+;;=== CHECK NET UNDER overunder_q$
+working$ = "work_error_capture"
+!include "load_pcb.scr"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layercontrol.scr"
+
+!include "explode_net.scr"
+!include "merged_data_create.scr"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layercontrol.scr"
+
+!include "layer_type.scr"
+!include "C:\ACT_60\Scr(main)\netlist_extract.scr"
+!include "export_net.scr"
+!include "save_pcb.scr"
+
+!include "export_net.scr"
+
+working$ = "mg_error_capture"
+!include "load_pcb.scr"
+!include "compare_net.scr"
+!include "save_pcb.scr"
+
+delete_pro$ = "import"
+!include "delete.scr"
+
+;;=== CREATING REPORT
+delete_pro$ = "all_trash"
+!include "delete.scr"
+
+!include "net_report.scr"
+
+print "Net Check Done"

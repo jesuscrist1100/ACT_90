@@ -1,0 +1,13 @@
+# License for DownStream CAM350 V9.X
+# By LONG
+
+PACKAGE ECAM350 act_inc 2008 0F8CFFCA5DCD48D0 COMPONENTS="CAM350-765W CAM_Accel_Export \
+	CAM_Accel_Import CAM_Advanced_NC_Editor CAM_Allegro_Cross_Probe CAM_Basic_NC_Editor \
+	CAM_Bed_Of_Nails_Editor CAM_CAMTEK_Option CAM_DFF_DFM CAM_DXF_Export CAM_DXF_Import \
+	CAM_Export CAM_Fast_Array_Module CAM_Flying_Probe_Editor CAM_GenCAD_Export CAM_GenCAD_Import \
+	CAM_Import_Info CAM_MRC_Agent CAM_MRC_DRC CAM_Macro_Debugging CAM_Mentor_Import \
+	CAM_Modification CAM_ODB_Export CAM_ODB_Import CAM_Optimization CAM_PADS_Export \
+	CAM_PADS_Import CAM_Panel_Editor CAM_PowerPCB_Cross_Probe CAM_Quote_Agent \
+	CAM_Reverse_Engineering CAM_Streams CAM_Zuken_Export CAM_Zuken_Import" SIGN=2DEC3A440AD658B6
+FEATURE ECAM350 act_inc 2008 permanent uncounted 69D88F9B1996F88C HOSTID=ID=10179 ISSUER=LONG \
+	ck=109 SIGN=6974CFD66FA02FB4

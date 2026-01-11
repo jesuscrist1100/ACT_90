@@ -1,0 +1,20 @@
+;;== check minwidth 
+if outer%(1) <> 1000 then
+	setlayer@ outer%(1)
+end if
+layer_alloff@ 1
+if outer%(2) <> 1000 then
+	setlayer@ outer%(2)
+end if
+
+if outer%(1) <> 1000 or outer%(2) <> 1000 then
+	minwidthdetect@
+	minwidthdetect@
+	setminwidthparms@ 0.1,50,1,15
+	minwidth_layer@ 
+end if
+
+text1$ = "최소폭을 검토하였습니다."
+text2$ = "INFO/FIND/Min Width 클릭"
+text3$ = "확인 후 Resume 클릭"
+suspend text1$ + CR! + text2$ + CR! + text3$

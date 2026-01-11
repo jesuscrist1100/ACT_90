@@ -1,0 +1,61 @@
+;;=== Merge pcb
+!include "C:\ACT_90\Scripts\load_pcb.scr"
+
+for i% = 1 to 2
+	if outer%(i%) <> 1000 then
+		layer$ = outer$(i%)
+
+		edit_removelyr@ outer%(i%)
+		for compo_counter% = 1 to 10
+			if outer_compo%(i%, compo_counter%) <> 1000 then
+				edit_removelyr@ outer_compo%(i%, compo_counter%)
+			end if
+		next
+
+		if working$ = "merge_pcb_work" then
+			merged_in_pcb$ = db_dir$ + outer$(i%) + ".pcb"
+		elseif working$ = "merge_pcb_org" then
+			merged_in_pcb$ = db_dir$ + "org" + outer$(i%) + ".pcb"
+		end if
+
+		external_map_layer_start@ merged_in_pcb$
+		external_map_layer2new@ 0,4
+		axy@ 0,0
+		file_merge_refresh@ 0,0,merged_in_pcb$
+		kill merged_in_pcb$
+	end if
+next
+
+if layer_max% > 3 then
+	for i% = inn_layer_min% to inn_layer_max%
+		if inner%(i%) <> 1000 then
+			layer$ = inner$(i%)
+			edit_removelyr@ inner%(i%)
+			for compo_counter% = 1 to 10
+				if inner_compo%(i%, compo_counter%) <> 1000 then
+					edit_removelyr@ inner_compo%(i%, compo_counter%)
+				end if
+			next
+
+			if working$ = "merge_pcb_work" then
+				merged_in_pcb$ = db_dir$ + inner$(i%) + ".pcb"
+			elseif working$ = "merge_pcb_org" then
+				merged_in_pcb$ = db_dir$ + "org" + inner$(i%) + ".pcb"
+			end if
+
+			external_map_layer_start@ merged_in_pcb$
+			external_map_layer2new@ 0,4
+			axy@ 0,0
+			file_merge_refresh@ 0,0,merged_in_pcb$
+			kill merged_in_pcb$
+		end if
+	next
+end if
+
+layer_alloff@ 0
+explode_part@
+	edit_selectall2@
+	explode_FillCustPoly@ -1
+back@
+
+!include "C:\ACT_90\Scripts\save_pcb.scr"

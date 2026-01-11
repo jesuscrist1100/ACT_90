@@ -1,0 +1,10 @@
+;;== Export net list
+if dbname! = orgfile$ then
+	export_net_name$ = db_dir$ + "org_net.net"
+elseif dbname! = workfile$ then
+	export_net_name$ = db_dir$ + "work_net.net"
+elseif dbname! = merged_net_workfile$ then
+	export_net_name$ = db_dir$ + "mg_net.net"
+end if
+export_nl_setparms@ 0,0,0,0,""
+export_nl_writout@ export_net_name$

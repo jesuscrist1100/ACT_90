@@ -1,0 +1,84 @@
+;;==== Save layer pcb
+for i% = 1 to 2
+	if i% = 1 and outer%(i%) <> 1000 then
+		layer$ = outer$(i%)
+		for j% = 0 to highestlayer!
+			delete_layer% = 1
+			if j% = outer%(i%) then
+				delete_layer% = 0
+			end if
+			if working$ <> "layer_pcb_org" then
+				for k% = 1 to 10
+					if outer_compo%(i%,k%) = j% then
+						delete_layer% = 0
+					end if
+				next
+			end if
+			if delete_layer% = 1 then	edit_removelyr@ j%
+		next
+		!include "C:\ACT_90\Scripts\save_pcb.scr"
+		!include "C:\ACT_90\Scripts\load_pcb.scr"
+	elseif i% = 2 and layer_max% <> 1 then
+		if outer%(i%) <> 1000 then
+			layer$ = outer$(i%)
+			for j% = 0 to highestlayer!
+				delete_layer% = 1
+				if j% = outer%(i%) then	delete_layer% = 0
+				if working$ <> "layer_pcb_org" then
+					for k% = 1 to 10
+						if outer_compo%(i%,k%) = j% then
+							delete_layer% = 0
+						end if
+					next
+				end if
+				if delete_layer% = 1 then	edit_removelyr@ j%
+			next
+			!include "C:\ACT_90\Scripts\save_pcb.scr"
+			!include "C:\ACT_90\Scripts\load_pcb.scr"
+		end if
+	end if
+next
+
+;;== Inner layer
+if layer_max% > 3 then
+	for i% = inn_layer_min% to inn_layer_max%
+		if inner%(i%) <> 1000 then
+			layer$ = inner$(i%)
+			if working$ = "layer_pcb_work" then
+				for j% = 0 to highestlayer!
+					delete_layer% = 1
+					if j% = inner%(i%) then
+						delete_layer% = 0
+					end if
+					for k% = 1 to 10
+						if inner_compo%(i%,k%) = j% then
+							delete_layer% = 0
+						end if
+					next
+					if delete_layer% = 1 then
+						edit_removelyr@ j%
+					end if
+				next
+				!include "C:\ACT_90\Scripts\save_pcb.scr"
+				!include "C:\ACT_90\Scripts\load_pcb.scr"
+			elseif working$ = "layer_pcb_org" then
+				for j% = 0 to highestlayer!
+					delete_layer% = 1
+					if j% = inner%(i%) then
+						delete_layer% = 0
+					end if
+					for k% = 1 to 10
+						if inner_compo%(i%,k%) = j% then
+							delete_layer% = 0
+						end if
+					next
+					if delete_layer% = 1 then
+						edit_removelyr@ j%
+					end if
+				next
+				!include "C:\ACT_90\Scripts\save_pcb.scr"
+				!include "C:\ACT_90\Scripts\load_pcb.scr"
+			end if
+		end if
+	next
+end if

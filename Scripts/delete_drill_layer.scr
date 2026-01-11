@@ -1,0 +1,35 @@
+;;== Drill data input
+util_nced@
+
+;;== Drill layer
+if drill_layer% <> 1000 then
+	setlayer@ drill_layer%
+	table% = tooltable!
+	edit_removelyr@ drill_layer%
+	nc_delete_table@ table%
+end if
+
+if build_up% = 1 then
+;;== BVH Drill layer
+	for bd% = 1 to 50
+		if bvh_drill%(bd%) <> 1000 then
+			setlayer@ bvh_drill%(bd%)
+			table% = tooltable!
+			edit_removelyr@ bvh_drill%(bd%)
+			nc_delete_table@ table%
+		end if
+	next
+
+;;== IVH Drill layer
+	for id% = inn_layer_min% to ivh_comp%
+		if ivh_drill%(id%) <> 1000 then
+			setlayer@ ivh_drill%(id%)
+			table% = tooltable!
+			edit_removelyr@ ivh_drill%(id%)
+			nc_delete_table@ table%
+		end if
+	next
+end if
+
+;;== Cam edit loading
+util_camed@

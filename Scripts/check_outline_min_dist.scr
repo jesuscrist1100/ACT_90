@@ -1,0 +1,30 @@
+;;== check_outline_min_dist.scr
+util_drc@
+drc_Set_Outline_Val@ 0,outline_mindist#
+
+for test% = 1 to 2
+	if outer%(test%) <> 1000 then
+		drc_Add_Drc_Lyr_To_Pass@ 0,outer%(test%),-1,0
+	end if
+next
+
+if layer_nax% > 3 then
+	for test% = inn_layer_min% to inn_layer_max%
+		if inner%(test%) <> 1000 then
+			drc_Add_Drc_Lyr_To_Pass@ 0,inner%(test%),-1,0
+		end if
+	next
+end if
+
+axy@ pcb_xstart# - 5, pcb_ystart# - 5
+axy@ pcb_xend# + 5, pcb_yend# + 5
+drc_deleteall@
+drc_NetlistExtract@
+drc_Run_Pass@ 0
+explode_allnets@
+end@
+
+text1$ = "외형선에 가까운 회로를 검색하였습니다."
+text2$ = "INFO/FIND/DRC_Violation 클릭"
+text3$ = "확인 후 Resume 클릭"
+suspend text1$ + CR! + text2$ + CR! + text3$

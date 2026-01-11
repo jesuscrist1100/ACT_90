@@ -1,0 +1,47 @@
+;;== Net Report Create
+print_msg "레포트 생성 중 입니다."
+output_file$ = db_dir$ + model_name$ + ".txt"
+
+open output_file$ for output as #2
+	_print #2, "NET CHECK PROGRAM REPORT FOR CAM350"
+	_print #2, ""
+	_print #2, "모 델 명 : " + model_name$
+	_print #2, "작 업 자 : " + operator_name$
+	_print #2, "검 사 일 : " + date$
+	_print #2, ""
+	_print #2, "인식마크 갯수 모양을 CHECK하세요."
+	_print #2, ""
+	_print #2, "                                           갯수                     모 양"
+	_print #2, ""
+	_print #2, "TOP 더미 인식마크 :  YES  [     개],   NO   *   R   ,   SQ"
+	_print #2, ""
+	_print #2, "BOT 더미 인식마크 :  YES  [     개],   NO   *   R   ,   SQ"
+	_print #2, ""
+	_print #2, "PCB 내부 인식마크 :  YES  [     개],   NO   *   R   ,   SQ"
+	_print #2, ""
+	_print #2, "NET CHECK 정보를 기록하세요."
+	_print #2, ""
+	_print #2, ""
+	_print #2, "OPEN, SHORT 확인 :       YES       ,        NO"
+	_print #2, ""
+	_print #2, ""
+	_print #2, "0.10mm 이하 회로및 MERGE CUT으로 인한 0.10mm 이하 회로 CHECK :"
+	_print #2, ""
+	_print #2, "                                      YES        ,         NO"
+	_print #2, ""
+	_print #2, model_name$ + " 에 대한 NET CHECK를 완료하였습니다."
+	_print #2, "OPEN, SHORT, MERGE에대한 ERROR를 CHECK하였습니다."
+	_print #2, ""
+	_print #2, ""
+	_print #2, "                                                                   작 성 자 : " + operator_name$
+	_print #2, ""
+	_print #2, ""
+	_print #2, ""
+	_print #2, ""
+	_print #2, ""
+	_print #2, ""
+	_print #2, ""
+	_print #2, ""
+	_print #2, ""
+	_print #2, "                                                                   승    인 : "
+close #2

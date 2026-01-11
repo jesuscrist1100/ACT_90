@@ -1,0 +1,17 @@
+;;=== Remove out contour
+layer_alloff@ 0
+delete_x1# = -10
+delete_y1# = -10
+delete_x2# = pcb_xsize# + 10
+delete_y2# = pcb_ysize# + 10
+
+edit_delete@
+	edit_group@
+	edit_outside@
+	edit_cross@
+		axy@ delete_x1#,delete_y1#
+		axy@ delete_x2#,delete_y2#
+	back@
+	delete_edits@ 4,1
+	edit_cross@
+back@

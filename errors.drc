@@ -1,0 +1,710 @@
+>>>>>>>>>>>> DRC report file <<<<<<<<<<<<
+Design         : c:\1\eunsung\imx1050-max96717f-20240318land_cut_execute.pcb
+Time/Date      : Mon Mar 25 10:45:10 2024
+Units          : Millimeters
+==========  DRC Rules for RUN  ==========
+Track To Track : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Start Time     : Mon Mar 25 10:45:13 2024
+
+-----------------------------------------
+Distance  Line:(23.99995:4.12521), (24.21001:4.33502)  Net:"Unknown" -
+  Line:(24.42007:6.39013), (24.42007:3.66014)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+-----------------------------------------
+Track To Track : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Time to check -  0:00
+Number of violations : 6
+=============  END DRC Run  =============
+
+==========  DRC Rules for RUN  ==========
+Track To Pad   : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Start Time     : Mon Mar 25 10:45:13 2024
+
+-----------------------------------------
+Distance  Line:(17.72488:17.27505), (17.88998:17.27505)  Net:"Unknown" - (18.05000:16.95000) Net:"Unknown"
+Distance  Line:(17.72488:17.27505), (17.88998:17.27505)  Net:"Unknown" - (18.05000:16.95000) Net:"Unknown"
+Distance  Line:(5.50012:9.83513), (5.50012:8.48766)  Net:"Unknown" - (5.86200:8.85500) Net:"Unknown"
+Distance  Line:(14.89202:23.89200), (15.24991:23.89200)  Net:"Unknown" - (15.00000:24.37500) Net:"Unknown"
+Distance  Line:(24.24989:15.05001), (24.24989:14.37513)  Net:"Unknown" - (24.62500:14.62500) Net:"Unknown"
+Distance  Line:(26.59990:16.65021), (27.22499:16.65021)  Net:"Unknown" - (27.24900:17.05000) Net:"Unknown"
+Distance  Line:(26.59990:16.65021), (27.22499:16.65021)  Net:"Unknown" - (27.24900:17.05000) Net:"Unknown"
+Distance  Line:(21.45005:15.85011), (23.20011:15.85011)  Net:"Unknown" - (22.75000:16.25000) Net:"Unknown"
+Distance  Line:(19.92325:25.15641), (20.14398:25.37714)  Net:"Unknown" - (20.20000:24.80000) Net:"Unknown"
+Distance  Line:(19.17319:23.03145), (19.39392:23.25218)  Net:"Unknown" - (18.80000:23.29300) Net:"Unknown"
+-----------------------------------------
+Track To Pad   : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Time to check -  0:00
+Number of violations : 10
+=============  END DRC Run  =============
+
+==========  DRC Rules for RUN  ==========
+Pad To Pad     : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Start Time     : Mon Mar 25 10:45:13 2024
+
+-----------------------------------------
+Distance  (15.87500:1.62500) Net:"Unknown" - (16.37400:1.62500) Net:"Unknown"
+Distance  (23.58000:7.96500) Net:"Unknown" - (23.58000:8.49000) Net:"Unknown"
+Distance  (1.70000:11.50000) Net:"Unknown" - (1.70000:12.00000) Net:"Unknown"
+Distance  (1.70000:12.00000) Net:"Unknown" - (1.70000:12.50000) Net:"Unknown"
+Distance  (1.70000:12.50000) Net:"Unknown" - (1.70000:13.00000) Net:"Unknown"
+Distance  (9.92505:11.42517) Net:"Unknown" - (10.24900:11.10000) Net:"Unknown"
+Distance  (10.24900:11.10000) Net:"Unknown" - (10.57504:10.77519) Net:"Unknown"
+Distance  (10.24900:11.10000) Net:"Unknown" - (10.57504:11.42517) Net:"Unknown"
+Distance  (9.92505:11.42517) Net:"Unknown" - (10.24900:11.75000) Net:"Unknown"
+Distance  (9.92505:12.07516) Net:"Unknown" - (10.24900:11.75000) Net:"Unknown"
+Distance  (10.24900:11.75000) Net:"Unknown" - (10.57504:11.42517) Net:"Unknown"
+Distance  (8.27700:11.74300) Net:"Unknown" - (8.80200:11.74300) Net:"Unknown"
+Distance  (9.27506:11.42517) Net:"Unknown" - (9.60000:11.75000) Net:"Unknown"
+Distance  (9.27506:12.07516) Net:"Unknown" - (9.60000:11.75000) Net:"Unknown"
+Distance  (9.60000:11.75000) Net:"Unknown" - (9.92505:12.07516) Net:"Unknown"
+Distance  (12.19900:11.10000) Net:"Unknown" - (12.52499:11.42517) Net:"Unknown"
+Distance  (12.19900:11.10000) Net:"Unknown" - (12.52499:10.77519) Net:"Unknown"
+Distance  (11.87501:10.77519) Net:"Unknown" - (12.19900:11.10000) Net:"Unknown"
+Distance  (11.87501:11.42517) Net:"Unknown" - (12.19900:11.75000) Net:"Unknown"
+Distance  (12.19900:12.40000) Net:"Unknown" - (12.52499:12.72515) Net:"Unknown"
+Distance  (12.19900:12.40000) Net:"Unknown" - (12.52499:12.07516) Net:"Unknown"
+Distance  (11.87501:12.07516) Net:"Unknown" - (12.19900:12.40000) Net:"Unknown"
+Distance  (12.52499:13.37513) Net:"Unknown" - (12.85000:13.05000) Net:"Unknown"
+Distance  (12.85000:13.05000) Net:"Unknown" - (13.17498:12.72515) Net:"Unknown"
+Distance  (12.85000:13.05000) Net:"Unknown" - (13.17498:13.37513) Net:"Unknown"
+Distance  (12.52499:12.72515) Net:"Unknown" - (12.85000:12.40000) Net:"Unknown"
+Distance  (12.52499:11.42517) Net:"Unknown" - (12.85000:11.75000) Net:"Unknown"
+Distance  (12.85000:11.75000) Net:"Unknown" - (13.17498:11.42517) Net:"Unknown"
+Distance  (12.85000:11.75000) Net:"Unknown" - (13.17498:12.07516) Net:"Unknown"
+Distance  (12.19900:11.75000) Net:"Unknown" - (12.52499:12.07516) Net:"Unknown"
+Distance  (12.52499:12.07516) Net:"Unknown" - (12.85000:12.40000) Net:"Unknown"
+Distance  (12.19900:11.75000) Net:"Unknown" - (12.52499:11.42517) Net:"Unknown"
+Distance  (12.85000:12.40000) Net:"Unknown" - (13.17498:12.07516) Net:"Unknown"
+Distance  (16.75000:13.05000) Net:"Unknown" - (17.07490:12.72515) Net:"Unknown"
+Distance  (16.75000:12.40000) Net:"Unknown" - (17.07490:12.72515) Net:"Unknown"
+Distance  (14.47495:13.37513) Net:"Unknown" - (14.80000:13.05000) Net:"Unknown"
+Distance  (15.12494:11.42517) Net:"Unknown" - (15.45000:11.10000) Net:"Unknown"
+Distance  (15.12494:10.77519) Net:"Unknown" - (15.45000:11.10000) Net:"Unknown"
+Distance  (14.80000:12.40000) Net:"Unknown" - (15.12494:12.07516) Net:"Unknown"
+Distance  (14.47495:12.07516) Net:"Unknown" - (14.80000:12.40000) Net:"Unknown"
+Distance  (14.47495:12.72515) Net:"Unknown" - (14.80000:12.40000) Net:"Unknown"
+Distance  (14.80000:13.05000) Net:"Unknown" - (15.12494:12.72515) Net:"Unknown"
+Distance  (14.80000:11.75000) Net:"Unknown" - (15.12494:11.42517) Net:"Unknown"
+Distance  (14.47495:11.42517) Net:"Unknown" - (14.80000:11.75000) Net:"Unknown"
+Distance  (14.47495:12.07516) Net:"Unknown" - (14.80000:11.75000) Net:"Unknown"
+Distance  (14.47495:11.42517) Net:"Unknown" - (14.80000:11.10000) Net:"Unknown"
+Distance  (14.80000:11.10000) Net:"Unknown" - (15.12494:10.77519) Net:"Unknown"
+Distance  (14.47495:10.77519) Net:"Unknown" - (14.80000:11.10000) Net:"Unknown"
+Distance  (16.42491:12.72515) Net:"Unknown" - (16.75000:13.05000) Net:"Unknown"
+Distance  (16.42491:13.37513) Net:"Unknown" - (16.75000:13.05000) Net:"Unknown"
+Distance  (16.75000:13.70000) Net:"Unknown" - (17.07490:13.37513) Net:"Unknown"
+Distance  (16.42491:12.07516) Net:"Unknown" - (16.75000:12.40000) Net:"Unknown"
+Distance  (16.75000:12.40000) Net:"Unknown" - (17.07490:12.07516) Net:"Unknown"
+Distance  (16.42491:12.72515) Net:"Unknown" - (16.75000:12.40000) Net:"Unknown"
+Distance  (16.10000:13.05000) Net:"Unknown" - (16.42491:12.72515) Net:"Unknown"
+Distance  (15.77492:13.37513) Net:"Unknown" - (16.10000:13.05000) Net:"Unknown"
+Distance  (16.10000:13.05000) Net:"Unknown" - (16.42491:13.37513) Net:"Unknown"
+Distance  (14.47495:12.72515) Net:"Unknown" - (14.80000:13.05000) Net:"Unknown"
+Distance  (14.15000:11.10000) Net:"Unknown" - (14.47495:11.42517) Net:"Unknown"
+Distance  (17.07490:12.07516) Net:"Unknown" - (17.40000:11.75000) Net:"Unknown"
+Distance  (16.42491:13.37513) Net:"Unknown" - (16.75000:13.70000) Net:"Unknown"
+Distance  (17.72488:12.72515) Net:"Unknown" - (18.05000:13.05000) Net:"Unknown"
+Distance  (17.72488:11.42517) Net:"Unknown" - (18.05000:11.75000) Net:"Unknown"
+Distance  (17.40000:11.75000) Net:"Unknown" - (17.72488:12.07516) Net:"Unknown"
+Distance  (17.40000:11.10000) Net:"Unknown" - (17.72488:11.42517) Net:"Unknown"
+Distance  (17.40000:11.75000) Net:"Unknown" - (17.72488:11.42517) Net:"Unknown"
+Distance  (24.67200:13.63700) Net:"Unknown" - (25.21700:13.63700) Net:"Unknown"
+Distance  (24.67200:12.54800) Net:"Unknown" - (25.21700:12.54800) Net:"Unknown"
+Distance  (8.95000:15.00000) Net:"Unknown" - (9.27506:14.67510) Net:"Unknown"
+Distance  (8.95000:15.65000) Net:"Unknown" - (9.27506:15.32509) Net:"Unknown"
+Distance  (9.27506:15.32509) Net:"Unknown" - (9.60000:15.65000) Net:"Unknown"
+Distance  (9.27506:15.32509) Net:"Unknown" - (9.60000:15.00000) Net:"Unknown"
+Distance  (9.27506:15.97508) Net:"Unknown" - (9.60000:15.65000) Net:"Unknown"
+Distance  (9.27506:15.97508) Net:"Unknown" - (9.60000:16.30000) Net:"Unknown"
+Distance  (8.95000:16.30000) Net:"Unknown" - (9.27506:15.97508) Net:"Unknown"
+Distance  (9.60000:15.65000) Net:"Unknown" - (9.92505:15.32509) Net:"Unknown"
+Distance  (9.92505:15.97508) Net:"Unknown" - (10.24900:15.65000) Net:"Unknown"
+Distance  (9.60000:16.30000) Net:"Unknown" - (9.92505:15.97508) Net:"Unknown"
+Distance  (9.92505:15.97508) Net:"Unknown" - (10.24900:16.30000) Net:"Unknown"
+Distance  (9.27506:14.67510) Net:"Unknown" - (9.60000:15.00000) Net:"Unknown"
+Distance  (9.60000:15.00000) Net:"Unknown" - (9.92505:14.67510) Net:"Unknown"
+Distance  (9.92505:15.32509) Net:"Unknown" - (10.24900:15.00000) Net:"Unknown"
+Distance  (9.92505:15.32509) Net:"Unknown" - (10.24900:15.65000) Net:"Unknown"
+Distance  (9.92505:14.67510) Net:"Unknown" - (10.24900:15.00000) Net:"Unknown"
+Distance  (10.24900:15.00000) Net:"Unknown" - (10.57504:14.67510) Net:"Unknown"
+Distance  (10.24900:15.65000) Net:"Unknown" - (10.57504:15.32509) Net:"Unknown"
+Distance  (9.27506:16.62506) Net:"Unknown" - (9.60000:16.30000) Net:"Unknown"
+Distance  (9.92505:16.62506) Net:"Unknown" - (10.24900:16.30000) Net:"Unknown"
+Distance  (10.24900:16.30000) Net:"Unknown" - (10.57504:15.97508) Net:"Unknown"
+Distance  (8.95000:14.35000) Net:"Unknown" - (9.27506:14.02512) Net:"Unknown"
+Distance  (9.27506:14.67510) Net:"Unknown" - (9.60000:14.35000) Net:"Unknown"
+Distance  (9.92505:14.67510) Net:"Unknown" - (10.24900:14.35000) Net:"Unknown"
+Distance  (9.92505:14.02512) Net:"Unknown" - (10.24900:14.35000) Net:"Unknown"
+Distance  (10.24900:14.35000) Net:"Unknown" - (10.57504:14.02512) Net:"Unknown"
+Distance  (9.27506:14.02512) Net:"Unknown" - (9.60000:14.35000) Net:"Unknown"
+Distance  (9.60000:14.35000) Net:"Unknown" - (9.92505:14.02512) Net:"Unknown"
+Distance  (12.85000:15.00000) Net:"Unknown" - (13.17498:14.67510) Net:"Unknown"
+Distance  (12.85000:15.00000) Net:"Unknown" - (13.17498:15.32509) Net:"Unknown"
+Distance  (12.52499:15.32509) Net:"Unknown" - (12.85000:15.65000) Net:"Unknown"
+Distance  (12.85000:15.65000) Net:"Unknown" - (13.17498:15.32509) Net:"Unknown"
+Distance  (12.52499:14.67510) Net:"Unknown" - (12.85000:14.35000) Net:"Unknown"
+Distance  (12.85000:14.35000) Net:"Unknown" - (13.17498:14.67510) Net:"Unknown"
+Distance  (12.19900:14.35000) Net:"Unknown" - (12.52499:14.67510) Net:"Unknown"
+Distance  (12.85000:16.95000) Net:"Unknown" - (13.17498:16.62506) Net:"Unknown"
+Distance  (12.52499:17.27505) Net:"Unknown" - (12.85000:16.95000) Net:"Unknown"
+Distance  (12.85000:16.95000) Net:"Unknown" - (13.17498:17.27505) Net:"Unknown"
+Distance  (11.54900:16.30000) Net:"Unknown" - (11.87501:15.97508) Net:"Unknown"
+Distance  (11.54900:15.65000) Net:"Unknown" - (11.87501:15.97508) Net:"Unknown"
+Distance  (11.22502:15.97508) Net:"Unknown" - (11.54900:16.30000) Net:"Unknown"
+Distance  (11.22502:15.97508) Net:"Unknown" - (11.54900:15.65000) Net:"Unknown"
+Distance  (10.89900:16.30000) Net:"Unknown" - (11.22502:15.97508) Net:"Unknown"
+Distance  (11.22502:16.62506) Net:"Unknown" - (11.54900:16.30000) Net:"Unknown"
+Distance  (11.22502:14.67510) Net:"Unknown" - (11.54900:14.35000) Net:"Unknown"
+Distance  (11.22502:14.02512) Net:"Unknown" - (11.54900:14.35000) Net:"Unknown"
+Distance  (11.54900:14.35000) Net:"Unknown" - (11.87501:14.02512) Net:"Unknown"
+Distance  (11.54900:15.00000) Net:"Unknown" - (11.87501:14.67510) Net:"Unknown"
+Distance  (11.87501:14.67510) Net:"Unknown" - (12.19900:14.35000) Net:"Unknown"
+Distance  (11.22502:15.32509) Net:"Unknown" - (11.54900:15.65000) Net:"Unknown"
+Distance  (11.54900:15.00000) Net:"Unknown" - (11.87501:15.32509) Net:"Unknown"
+Distance  (11.22502:14.67510) Net:"Unknown" - (11.54900:15.00000) Net:"Unknown"
+Distance  (10.89900:15.65000) Net:"Unknown" - (11.22502:15.32509) Net:"Unknown"
+Distance  (10.89900:15.00000) Net:"Unknown" - (11.22502:15.32509) Net:"Unknown"
+Distance  (10.89900:14.35000) Net:"Unknown" - (11.22502:14.67510) Net:"Unknown"
+Distance  (12.19900:14.35000) Net:"Unknown" - (12.52499:14.02512) Net:"Unknown"
+Distance  (16.75000:16.30000) Net:"Unknown" - (17.07490:15.97508) Net:"Unknown"
+Distance  (16.75000:15.65000) Net:"Unknown" - (17.07490:15.97508) Net:"Unknown"
+Distance  (14.47495:15.97508) Net:"Unknown" - (14.80000:15.65000) Net:"Unknown"
+Distance  (14.15000:15.65000) Net:"Unknown" - (14.47495:15.97508) Net:"Unknown"
+Distance  (16.42491:16.62506) Net:"Unknown" - (16.75000:16.30000) Net:"Unknown"
+Distance  (16.75000:16.30000) Net:"Unknown" - (17.07490:16.62506) Net:"Unknown"
+Distance  (14.15000:16.30000) Net:"Unknown" - (14.47495:16.62506) Net:"Unknown"
+Distance  (16.10000:15.65000) Net:"Unknown" - (16.42491:15.97508) Net:"Unknown"
+Distance  (16.42491:15.97508) Net:"Unknown" - (16.75000:15.65000) Net:"Unknown"
+Distance  (16.10000:15.00000) Net:"Unknown" - (16.42491:15.32509) Net:"Unknown"
+Distance  (16.10000:15.00000) Net:"Unknown" - (16.42491:14.67510) Net:"Unknown"
+Distance  (15.77492:14.67510) Net:"Unknown" - (16.10000:15.00000) Net:"Unknown"
+Distance  (15.77492:15.32509) Net:"Unknown" - (16.10000:15.65000) Net:"Unknown"
+Distance  (16.75000:15.00000) Net:"Unknown" - (17.07490:15.32509) Net:"Unknown"
+Distance  (16.42491:14.67510) Net:"Unknown" - (16.75000:15.00000) Net:"Unknown"
+Distance  (16.75000:15.00000) Net:"Unknown" - (17.07490:14.67510) Net:"Unknown"
+Distance  (16.10000:15.65000) Net:"Unknown" - (16.42491:15.32509) Net:"Unknown"
+Distance  (16.42491:15.32509) Net:"Unknown" - (16.75000:15.65000) Net:"Unknown"
+Distance  (14.80000:15.65000) Net:"Unknown" - (15.12494:15.97508) Net:"Unknown"
+Distance  (14.47495:15.32509) Net:"Unknown" - (14.80000:15.65000) Net:"Unknown"
+Distance  (14.80000:15.00000) Net:"Unknown" - (15.12494:15.32509) Net:"Unknown"
+Distance  (14.80000:15.00000) Net:"Unknown" - (15.12494:14.67510) Net:"Unknown"
+Distance  (14.15000:14.35000) Net:"Unknown" - (14.47495:14.67510) Net:"Unknown"
+Distance  (16.75000:16.95000) Net:"Unknown" - (17.07490:16.62506) Net:"Unknown"
+Distance  (16.75000:16.95000) Net:"Unknown" - (17.07490:17.27505) Net:"Unknown"
+Distance  (16.42491:17.27505) Net:"Unknown" - (16.75000:16.95000) Net:"Unknown"
+Distance  (16.10000:16.95000) Net:"Unknown" - (16.42491:16.62506) Net:"Unknown"
+Distance  (16.75000:14.35000) Net:"Unknown" - (17.07490:14.67510) Net:"Unknown"
+Distance  (16.75000:14.35000) Net:"Unknown" - (17.07490:14.02512) Net:"Unknown"
+Distance  (16.42491:14.02512) Net:"Unknown" - (16.75000:14.35000) Net:"Unknown"
+Distance  (15.77492:17.27505) Net:"Unknown" - (16.10000:16.95000) Net:"Unknown"
+Distance  (16.10000:16.95000) Net:"Unknown" - (16.42491:17.27505) Net:"Unknown"
+Distance  (15.45000:16.95000) Net:"Unknown" - (15.77492:16.62506) Net:"Unknown"
+Distance  (15.12494:16.62506) Net:"Unknown" - (15.45000:16.95000) Net:"Unknown"
+Distance  (15.45000:16.95000) Net:"Unknown" - (15.77492:17.27505) Net:"Unknown"
+Distance  (17.72488:17.27505) Net:"Unknown" - (18.05000:16.95000) Net:"Unknown"
+Distance  (22.75000:16.25000) Net:"Unknown" - (22.75000:16.75000) Net:"Unknown"
+Distance  (9.92505:17.92503) Net:"Unknown" - (10.24900:18.25000) Net:"Unknown"
+Distance  (9.92505:18.57502) Net:"Unknown" - (10.24900:18.25000) Net:"Unknown"
+Distance  (10.24900:18.25000) Net:"Unknown" - (10.57504:18.57502) Net:"Unknown"
+Distance  (12.19900:18.25000) Net:"Unknown" - (12.52499:18.57502) Net:"Unknown"
+Distance  (11.54900:18.90000) Net:"Unknown" - (11.87501:19.22501) Net:"Unknown"
+Distance  (11.22502:18.57502) Net:"Unknown" - (11.54900:18.90000) Net:"Unknown"
+Distance  (11.22502:19.22501) Net:"Unknown" - (11.54900:18.90000) Net:"Unknown"
+Distance  (11.87501:18.57502) Net:"Unknown" - (12.19900:18.25000) Net:"Unknown"
+Distance  (11.54900:18.25000) Net:"Unknown" - (11.87501:18.57502) Net:"Unknown"
+Distance  (11.22502:19.22501) Net:"Unknown" - (11.54900:19.55000) Net:"Unknown"
+Distance  (11.87501:17.92503) Net:"Unknown" - (12.19900:18.25000) Net:"Unknown"
+Distance  (13.17498:17.92503) Net:"Unknown" - (13.50000:18.25000) Net:"Unknown"
+Distance  (13.17498:18.57502) Net:"Unknown" - (13.50000:18.25000) Net:"Unknown"
+Distance  (13.50000:18.25000) Net:"Unknown" - (13.82497:17.92503) Net:"Unknown"
+Distance  (13.50000:18.25000) Net:"Unknown" - (13.82497:18.57502) Net:"Unknown"
+Distance  (11.22502:17.92503) Net:"Unknown" - (11.54900:18.25000) Net:"Unknown"
+Distance  (11.22502:18.57502) Net:"Unknown" - (11.54900:18.25000) Net:"Unknown"
+Distance  (10.89900:18.25000) Net:"Unknown" - (11.22502:18.57502) Net:"Unknown"
+Distance  (17.07490:17.92503) Net:"Unknown" - (17.40000:18.25000) Net:"Unknown"
+Distance  (15.12494:17.92503) Net:"Unknown" - (15.45000:18.25000) Net:"Unknown"
+Distance  (15.45000:18.25000) Net:"Unknown" - (15.77492:17.92503) Net:"Unknown"
+Distance  (15.45000:18.25000) Net:"Unknown" - (15.77492:18.57502) Net:"Unknown"
+Distance  (17.07490:19.22501) Net:"Unknown" - (17.40000:19.55000) Net:"Unknown"
+Distance  (14.15000:18.25000) Net:"Unknown" - (14.47495:17.92503) Net:"Unknown"
+Distance  (15.77492:17.92503) Net:"Unknown" - (16.10000:17.60000) Net:"Unknown"
+Distance  (15.45000:17.60000) Net:"Unknown" - (15.77492:17.92503) Net:"Unknown"
+Distance  (14.15000:18.25000) Net:"Unknown" - (14.47495:18.57502) Net:"Unknown"
+Distance  (17.07490:18.57502) Net:"Unknown" - (17.40000:18.25000) Net:"Unknown"
+Distance  (17.07490:18.57502) Net:"Unknown" - (17.40000:18.90000) Net:"Unknown"
+Distance  (17.40000:18.90000) Net:"Unknown" - (17.72488:19.22501) Net:"Unknown"
+Distance  (17.40000:18.25000) Net:"Unknown" - (17.72488:18.57502) Net:"Unknown"
+Distance  (17.40000:18.90000) Net:"Unknown" - (17.72488:18.57502) Net:"Unknown"
+Distance  (12.00000:23.80000) Net:"Unknown" - (12.47700:23.55500) Net:"Unknown"
+Distance  (11.48000:23.97500) Net:"Unknown" - (12.00000:23.80000) Net:"Unknown"
+Distance  (4.67700:24.93500) Net:"Unknown" - (5.23200:24.93500) Net:"Unknown"
+Distance  (8.32200:24.79000) Net:"Unknown" - (8.87700:24.79000) Net:"Unknown"
+Distance  (12.80000:26.10000) Net:"Unknown" - (13.19900:26.40000) Net:"Unknown"
+Distance  (13.19900:26.40000) Net:"Unknown" - (13.60000:26.10000) Net:"Unknown"
+Distance  (12.40000:26.40000) Net:"Unknown" - (12.80000:26.10000) Net:"Unknown"
+Distance  (14.40000:26.10000) Net:"Unknown" - (14.80000:26.40000) Net:"Unknown"
+Distance  (15.50000:24.75000) Net:"Unknown" - (16.00000:24.90000) Net:"Unknown"
+Distance  (11.87501:10.77519) Net:"Unknown" - (12.19900:10.45000) Net:"Unknown"
+Distance  (10.89900:10.45000) Net:"Unknown" - (11.22502:10.77519) Net:"Unknown"
+Distance  (10.24900:10.45000) Net:"Unknown" - (10.57504:10.77519) Net:"Unknown"
+Distance  (9.27506:10.77519) Net:"Unknown" - (9.60000:10.45000) Net:"Unknown"
+Distance  (9.92505:10.77519) Net:"Unknown" - (10.24900:10.45000) Net:"Unknown"
+Distance  (9.60000:10.45000) Net:"Unknown" - (9.92505:10.77519) Net:"Unknown"
+Distance  (10.24900:13.70000) Net:"Unknown" - (10.57504:13.37513) Net:"Unknown"
+Distance  (14.47495:10.77519) Net:"Unknown" - (14.80000:10.45000) Net:"Unknown"
+Distance  (14.15000:11.10000) Net:"Unknown" - (14.47495:10.77519) Net:"Unknown"
+Distance  (10.57504:15.32509) Net:"Unknown" - (10.89900:15.65000) Net:"Unknown"
+Distance  (10.57504:15.32509) Net:"Unknown" - (10.89900:15.00000) Net:"Unknown"
+Distance  (10.57504:15.97508) Net:"Unknown" - (10.89900:15.65000) Net:"Unknown"
+Distance  (10.57504:15.97508) Net:"Unknown" - (10.89900:16.30000) Net:"Unknown"
+Distance  (10.57504:16.62506) Net:"Unknown" - (10.89900:16.30000) Net:"Unknown"
+Distance  (10.57504:14.67510) Net:"Unknown" - (10.89900:14.35000) Net:"Unknown"
+Distance  (10.57504:14.02512) Net:"Unknown" - (10.89900:14.35000) Net:"Unknown"
+Distance  (10.57504:14.67510) Net:"Unknown" - (10.89900:15.00000) Net:"Unknown"
+Distance  (10.57504:17.92503) Net:"Unknown" - (10.89900:18.25000) Net:"Unknown"
+Distance  (10.57504:18.57502) Net:"Unknown" - (10.89900:18.25000) Net:"Unknown"
+Distance  (15.77492:17.27505) Net:"Unknown" - (16.10000:17.60000) Net:"Unknown"
+Distance  (16.10000:17.60000) Net:"Unknown" - (16.42491:17.27505) Net:"Unknown"
+Distance  (14.15000:16.95000) Net:"Unknown" - (14.47495:17.27505) Net:"Unknown"
+Distance  (15.12494:17.27505) Net:"Unknown" - (15.45000:17.60000) Net:"Unknown"
+Distance  (15.45000:17.60000) Net:"Unknown" - (15.77492:17.27505) Net:"Unknown"
+Distance  (7.52000:20.44500) Net:"Unknown" - (7.52000:21.00000) Net:"Unknown"
+Distance  (13.82497:14.02512) Net:"Unknown" - (14.15000:13.70000) Net:"Unknown"
+Distance  (14.15000:13.70000) Net:"Unknown" - (14.47495:14.02512) Net:"Unknown"
+Distance  (13.82497:13.37513) Net:"Unknown" - (14.15000:13.70000) Net:"Unknown"
+Distance  (13.82497:16.62506) Net:"Unknown" - (14.15000:16.30000) Net:"Unknown"
+Distance  (13.82497:15.97508) Net:"Unknown" - (14.15000:15.65000) Net:"Unknown"
+Distance  (13.82497:14.02512) Net:"Unknown" - (14.15000:14.35000) Net:"Unknown"
+Distance  (16.42491:14.02512) Net:"Unknown" - (16.75000:13.70000) Net:"Unknown"
+Distance  (13.82497:14.67510) Net:"Unknown" - (14.15000:14.35000) Net:"Unknown"
+Distance  (13.82497:16.62506) Net:"Unknown" - (14.15000:16.95000) Net:"Unknown"
+Distance  (13.82497:17.27505) Net:"Unknown" - (14.15000:16.95000) Net:"Unknown"
+Distance  (9.92505:14.02512) Net:"Unknown" - (10.24900:13.70000) Net:"Unknown"
+Distance  (10.24900:13.70000) Net:"Unknown" - (10.57504:14.02512) Net:"Unknown"
+Distance  (13.82497:10.77519) Net:"Unknown" - (14.15000:10.45000) Net:"Unknown"
+Distance  (13.82497:10.77519) Net:"Unknown" - (14.15000:11.10000) Net:"Unknown"
+Distance  (13.82497:17.92503) Net:"Unknown" - (14.15000:18.25000) Net:"Unknown"
+Distance  (13.82497:18.57502) Net:"Unknown" - (14.15000:18.25000) Net:"Unknown"
+-----------------------------------------
+Pad To Pad     : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Time to check -  0:00
+Number of violations : 243
+=============  END DRC Run  =============
+
+
+Design         : c:\1\eunsung\imx1050-max96717f-20240318land_cut_execute.pcb
+Start Time/Date: Mon Mar 25 10:45:10 2024
+End   Time/Date: Mon Mar 25 10:45:13 2024
+Total Time -  0:03
+>>>>>>>>>>>> END report file <<<<<<<<<<<<
+>
+>
+>   END OF PREVIOUS FILE
+>
+>
+>>>>>>>>>>>> DRC report file <<<<<<<<<<<<
+Design         : c:\1\eunsung\imx1050-max96717f-20240318land_cut_execute.pcb
+Time/Date      : Mon Mar 25 10:37:12 2024
+Units          : Millimeters
+==========  DRC Rules for RUN  ==========
+Track To Track : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Start Time     : Mon Mar 25 10:37:15 2024
+
+-----------------------------------------
+Distance  Line:(23.99995:4.12521), (24.21001:4.33502)  Net:"Unknown" -
+  Line:(24.42007:6.39013), (24.42007:3.66014)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+Distance  Line:(23.78989:12.40003), (23.99995:12.19022)  Net:"Unknown" -
+  Line:(24.21001:12.32002), (24.21001:6.60019)  Net:"Unknown"
+-----------------------------------------
+Track To Track : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Time to check -  0:00
+Number of violations : 6
+=============  END DRC Run  =============
+
+==========  DRC Rules for RUN  ==========
+Track To Pad   : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Start Time     : Mon Mar 25 10:37:15 2024
+
+-----------------------------------------
+Distance  Line:(17.72488:17.27505), (17.88998:17.27505)  Net:"Unknown" - (18.05000:16.95000) Net:"Unknown"
+Distance  Line:(17.72488:17.27505), (17.88998:17.27505)  Net:"Unknown" - (18.05000:16.95000) Net:"Unknown"
+Distance  Line:(5.50012:9.83513), (5.50012:8.48766)  Net:"Unknown" - (5.86200:8.85500) Net:"Unknown"
+Distance  Line:(14.89202:23.89200), (15.24991:23.89200)  Net:"Unknown" - (15.00000:24.37500) Net:"Unknown"
+Distance  Line:(24.24989:15.05001), (24.24989:14.37513)  Net:"Unknown" - (24.62500:14.62500) Net:"Unknown"
+Distance  Line:(26.59990:16.65021), (27.22499:16.65021)  Net:"Unknown" - (27.24900:17.05000) Net:"Unknown"
+Distance  Line:(26.59990:16.65021), (27.22499:16.65021)  Net:"Unknown" - (27.24900:17.05000) Net:"Unknown"
+Distance  Line:(21.45005:15.85011), (23.20011:15.85011)  Net:"Unknown" - (22.75000:16.25000) Net:"Unknown"
+Distance  Line:(19.92325:25.15641), (20.14398:25.37714)  Net:"Unknown" - (20.20000:24.80000) Net:"Unknown"
+Distance  Line:(19.17319:23.03145), (19.39392:23.25218)  Net:"Unknown" - (18.80000:23.29300) Net:"Unknown"
+-----------------------------------------
+Track To Pad   : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Time to check -  0:00
+Number of violations : 10
+=============  END DRC Run  =============
+
+==========  DRC Rules for RUN  ==========
+Pad To Pad     : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Start Time     : Mon Mar 25 10:37:15 2024
+
+-----------------------------------------
+Distance  (15.87500:1.62500) Net:"Unknown" - (16.37400:1.62500) Net:"Unknown"
+Distance  (23.58000:7.96500) Net:"Unknown" - (23.58000:8.49000) Net:"Unknown"
+Distance  (1.70000:11.50000) Net:"Unknown" - (1.70000:12.00000) Net:"Unknown"
+Distance  (1.70000:12.00000) Net:"Unknown" - (1.70000:12.50000) Net:"Unknown"
+Distance  (1.70000:12.50000) Net:"Unknown" - (1.70000:13.00000) Net:"Unknown"
+Distance  (9.92505:11.42517) Net:"Unknown" - (10.24900:11.10000) Net:"Unknown"
+Distance  (10.24900:11.10000) Net:"Unknown" - (10.57504:10.77519) Net:"Unknown"
+Distance  (10.24900:11.10000) Net:"Unknown" - (10.57504:11.42517) Net:"Unknown"
+Distance  (9.92505:11.42517) Net:"Unknown" - (10.24900:11.75000) Net:"Unknown"
+Distance  (9.92505:12.07516) Net:"Unknown" - (10.24900:11.75000) Net:"Unknown"
+Distance  (10.24900:11.75000) Net:"Unknown" - (10.57504:11.42517) Net:"Unknown"
+Distance  (8.27700:11.74300) Net:"Unknown" - (8.80200:11.74300) Net:"Unknown"
+Distance  (9.27506:11.42517) Net:"Unknown" - (9.60000:11.75000) Net:"Unknown"
+Distance  (9.27506:12.07516) Net:"Unknown" - (9.60000:11.75000) Net:"Unknown"
+Distance  (9.60000:11.75000) Net:"Unknown" - (9.92505:12.07516) Net:"Unknown"
+Distance  (12.19900:11.10000) Net:"Unknown" - (12.52499:11.42517) Net:"Unknown"
+Distance  (12.19900:11.10000) Net:"Unknown" - (12.52499:10.77519) Net:"Unknown"
+Distance  (11.87501:10.77519) Net:"Unknown" - (12.19900:11.10000) Net:"Unknown"
+Distance  (11.87501:11.42517) Net:"Unknown" - (12.19900:11.75000) Net:"Unknown"
+Distance  (12.19900:12.40000) Net:"Unknown" - (12.52499:12.72515) Net:"Unknown"
+Distance  (12.19900:12.40000) Net:"Unknown" - (12.52499:12.07516) Net:"Unknown"
+Distance  (11.87501:12.07516) Net:"Unknown" - (12.19900:12.40000) Net:"Unknown"
+Distance  (12.52499:13.37513) Net:"Unknown" - (12.85000:13.05000) Net:"Unknown"
+Distance  (12.85000:13.05000) Net:"Unknown" - (13.17498:12.72515) Net:"Unknown"
+Distance  (12.85000:13.05000) Net:"Unknown" - (13.17498:13.37513) Net:"Unknown"
+Distance  (12.52499:12.72515) Net:"Unknown" - (12.85000:12.40000) Net:"Unknown"
+Distance  (12.52499:11.42517) Net:"Unknown" - (12.85000:11.75000) Net:"Unknown"
+Distance  (12.85000:11.75000) Net:"Unknown" - (13.17498:11.42517) Net:"Unknown"
+Distance  (12.85000:11.75000) Net:"Unknown" - (13.17498:12.07516) Net:"Unknown"
+Distance  (12.19900:11.75000) Net:"Unknown" - (12.52499:12.07516) Net:"Unknown"
+Distance  (12.52499:12.07516) Net:"Unknown" - (12.85000:12.40000) Net:"Unknown"
+Distance  (12.19900:11.75000) Net:"Unknown" - (12.52499:11.42517) Net:"Unknown"
+Distance  (12.85000:12.40000) Net:"Unknown" - (13.17498:12.07516) Net:"Unknown"
+Distance  (16.75000:13.05000) Net:"Unknown" - (17.07490:12.72515) Net:"Unknown"
+Distance  (16.75000:12.40000) Net:"Unknown" - (17.07490:12.72515) Net:"Unknown"
+Distance  (14.47495:13.37513) Net:"Unknown" - (14.80000:13.05000) Net:"Unknown"
+Distance  (15.12494:11.42517) Net:"Unknown" - (15.45000:11.10000) Net:"Unknown"
+Distance  (15.12494:10.77519) Net:"Unknown" - (15.45000:11.10000) Net:"Unknown"
+Distance  (14.80000:12.40000) Net:"Unknown" - (15.12494:12.07516) Net:"Unknown"
+Distance  (14.47495:12.07516) Net:"Unknown" - (14.80000:12.40000) Net:"Unknown"
+Distance  (14.47495:12.72515) Net:"Unknown" - (14.80000:12.40000) Net:"Unknown"
+Distance  (14.80000:13.05000) Net:"Unknown" - (15.12494:12.72515) Net:"Unknown"
+Distance  (14.80000:11.75000) Net:"Unknown" - (15.12494:11.42517) Net:"Unknown"
+Distance  (14.47495:11.42517) Net:"Unknown" - (14.80000:11.75000) Net:"Unknown"
+Distance  (14.47495:12.07516) Net:"Unknown" - (14.80000:11.75000) Net:"Unknown"
+Distance  (14.47495:11.42517) Net:"Unknown" - (14.80000:11.10000) Net:"Unknown"
+Distance  (14.80000:11.10000) Net:"Unknown" - (15.12494:10.77519) Net:"Unknown"
+Distance  (14.47495:10.77519) Net:"Unknown" - (14.80000:11.10000) Net:"Unknown"
+Distance  (16.42491:12.72515) Net:"Unknown" - (16.75000:13.05000) Net:"Unknown"
+Distance  (16.42491:13.37513) Net:"Unknown" - (16.75000:13.05000) Net:"Unknown"
+Distance  (16.75000:13.70000) Net:"Unknown" - (17.07490:13.37513) Net:"Unknown"
+Distance  (16.42491:12.07516) Net:"Unknown" - (16.75000:12.40000) Net:"Unknown"
+Distance  (16.75000:12.40000) Net:"Unknown" - (17.07490:12.07516) Net:"Unknown"
+Distance  (16.42491:12.72515) Net:"Unknown" - (16.75000:12.40000) Net:"Unknown"
+Distance  (16.10000:13.05000) Net:"Unknown" - (16.42491:12.72515) Net:"Unknown"
+Distance  (15.77492:13.37513) Net:"Unknown" - (16.10000:13.05000) Net:"Unknown"
+Distance  (16.10000:13.05000) Net:"Unknown" - (16.42491:13.37513) Net:"Unknown"
+Distance  (14.47495:12.72515) Net:"Unknown" - (14.80000:13.05000) Net:"Unknown"
+Distance  (14.15000:11.10000) Net:"Unknown" - (14.47495:11.42517) Net:"Unknown"
+Distance  (17.07490:12.07516) Net:"Unknown" - (17.40000:11.75000) Net:"Unknown"
+Distance  (16.42491:13.37513) Net:"Unknown" - (16.75000:13.70000) Net:"Unknown"
+Distance  (17.72488:12.72515) Net:"Unknown" - (18.05000:13.05000) Net:"Unknown"
+Distance  (17.72488:11.42517) Net:"Unknown" - (18.05000:11.75000) Net:"Unknown"
+Distance  (17.40000:11.75000) Net:"Unknown" - (17.72488:12.07516) Net:"Unknown"
+Distance  (17.40000:11.10000) Net:"Unknown" - (17.72488:11.42517) Net:"Unknown"
+Distance  (17.40000:11.75000) Net:"Unknown" - (17.72488:11.42517) Net:"Unknown"
+Distance  (24.67200:13.63700) Net:"Unknown" - (25.21700:13.63700) Net:"Unknown"
+Distance  (24.67200:12.54800) Net:"Unknown" - (25.21700:12.54800) Net:"Unknown"
+Distance  (8.95000:15.00000) Net:"Unknown" - (9.27506:14.67510) Net:"Unknown"
+Distance  (8.95000:15.65000) Net:"Unknown" - (9.27506:15.32509) Net:"Unknown"
+Distance  (9.27506:15.32509) Net:"Unknown" - (9.60000:15.65000) Net:"Unknown"
+Distance  (9.27506:15.32509) Net:"Unknown" - (9.60000:15.00000) Net:"Unknown"
+Distance  (9.27506:15.97508) Net:"Unknown" - (9.60000:15.65000) Net:"Unknown"
+Distance  (9.27506:15.97508) Net:"Unknown" - (9.60000:16.30000) Net:"Unknown"
+Distance  (8.95000:16.30000) Net:"Unknown" - (9.27506:15.97508) Net:"Unknown"
+Distance  (9.60000:15.65000) Net:"Unknown" - (9.92505:15.32509) Net:"Unknown"
+Distance  (9.92505:15.97508) Net:"Unknown" - (10.24900:15.65000) Net:"Unknown"
+Distance  (9.60000:16.30000) Net:"Unknown" - (9.92505:15.97508) Net:"Unknown"
+Distance  (9.92505:15.97508) Net:"Unknown" - (10.24900:16.30000) Net:"Unknown"
+Distance  (9.27506:14.67510) Net:"Unknown" - (9.60000:15.00000) Net:"Unknown"
+Distance  (9.60000:15.00000) Net:"Unknown" - (9.92505:14.67510) Net:"Unknown"
+Distance  (9.92505:15.32509) Net:"Unknown" - (10.24900:15.00000) Net:"Unknown"
+Distance  (9.92505:15.32509) Net:"Unknown" - (10.24900:15.65000) Net:"Unknown"
+Distance  (9.92505:14.67510) Net:"Unknown" - (10.24900:15.00000) Net:"Unknown"
+Distance  (10.24900:15.00000) Net:"Unknown" - (10.57504:14.67510) Net:"Unknown"
+Distance  (10.24900:15.65000) Net:"Unknown" - (10.57504:15.32509) Net:"Unknown"
+Distance  (9.27506:16.62506) Net:"Unknown" - (9.60000:16.30000) Net:"Unknown"
+Distance  (9.92505:16.62506) Net:"Unknown" - (10.24900:16.30000) Net:"Unknown"
+Distance  (10.24900:16.30000) Net:"Unknown" - (10.57504:15.97508) Net:"Unknown"
+Distance  (8.95000:14.35000) Net:"Unknown" - (9.27506:14.02512) Net:"Unknown"
+Distance  (9.27506:14.67510) Net:"Unknown" - (9.60000:14.35000) Net:"Unknown"
+Distance  (9.92505:14.67510) Net:"Unknown" - (10.24900:14.35000) Net:"Unknown"
+Distance  (9.92505:14.02512) Net:"Unknown" - (10.24900:14.35000) Net:"Unknown"
+Distance  (10.24900:14.35000) Net:"Unknown" - (10.57504:14.02512) Net:"Unknown"
+Distance  (9.27506:14.02512) Net:"Unknown" - (9.60000:14.35000) Net:"Unknown"
+Distance  (9.60000:14.35000) Net:"Unknown" - (9.92505:14.02512) Net:"Unknown"
+Distance  (12.85000:15.00000) Net:"Unknown" - (13.17498:14.67510) Net:"Unknown"
+Distance  (12.85000:15.00000) Net:"Unknown" - (13.17498:15.32509) Net:"Unknown"
+Distance  (12.52499:15.32509) Net:"Unknown" - (12.85000:15.65000) Net:"Unknown"
+Distance  (12.85000:15.65000) Net:"Unknown" - (13.17498:15.32509) Net:"Unknown"
+Distance  (12.52499:14.67510) Net:"Unknown" - (12.85000:14.35000) Net:"Unknown"
+Distance  (12.85000:14.35000) Net:"Unknown" - (13.17498:14.67510) Net:"Unknown"
+Distance  (12.19900:14.35000) Net:"Unknown" - (12.52499:14.67510) Net:"Unknown"
+Distance  (12.85000:16.95000) Net:"Unknown" - (13.17498:16.62506) Net:"Unknown"
+Distance  (12.52499:17.27505) Net:"Unknown" - (12.85000:16.95000) Net:"Unknown"
+Distance  (12.85000:16.95000) Net:"Unknown" - (13.17498:17.27505) Net:"Unknown"
+Distance  (11.54900:16.30000) Net:"Unknown" - (11.87501:15.97508) Net:"Unknown"
+Distance  (11.54900:15.65000) Net:"Unknown" - (11.87501:15.97508) Net:"Unknown"
+Distance  (11.22502:15.97508) Net:"Unknown" - (11.54900:16.30000) Net:"Unknown"
+Distance  (11.22502:15.97508) Net:"Unknown" - (11.54900:15.65000) Net:"Unknown"
+Distance  (10.89900:16.30000) Net:"Unknown" - (11.22502:15.97508) Net:"Unknown"
+Distance  (11.22502:16.62506) Net:"Unknown" - (11.54900:16.30000) Net:"Unknown"
+Distance  (11.22502:14.67510) Net:"Unknown" - (11.54900:14.35000) Net:"Unknown"
+Distance  (11.22502:14.02512) Net:"Unknown" - (11.54900:14.35000) Net:"Unknown"
+Distance  (11.54900:14.35000) Net:"Unknown" - (11.87501:14.02512) Net:"Unknown"
+Distance  (11.54900:15.00000) Net:"Unknown" - (11.87501:14.67510) Net:"Unknown"
+Distance  (11.87501:14.67510) Net:"Unknown" - (12.19900:14.35000) Net:"Unknown"
+Distance  (11.22502:15.32509) Net:"Unknown" - (11.54900:15.65000) Net:"Unknown"
+Distance  (11.54900:15.00000) Net:"Unknown" - (11.87501:15.32509) Net:"Unknown"
+Distance  (11.22502:14.67510) Net:"Unknown" - (11.54900:15.00000) Net:"Unknown"
+Distance  (10.89900:15.65000) Net:"Unknown" - (11.22502:15.32509) Net:"Unknown"
+Distance  (10.89900:15.00000) Net:"Unknown" - (11.22502:15.32509) Net:"Unknown"
+Distance  (10.89900:14.35000) Net:"Unknown" - (11.22502:14.67510) Net:"Unknown"
+Distance  (12.19900:14.35000) Net:"Unknown" - (12.52499:14.02512) Net:"Unknown"
+Distance  (16.75000:16.30000) Net:"Unknown" - (17.07490:15.97508) Net:"Unknown"
+Distance  (16.75000:15.65000) Net:"Unknown" - (17.07490:15.97508) Net:"Unknown"
+Distance  (14.47495:15.97508) Net:"Unknown" - (14.80000:15.65000) Net:"Unknown"
+Distance  (14.15000:15.65000) Net:"Unknown" - (14.47495:15.97508) Net:"Unknown"
+Distance  (16.42491:16.62506) Net:"Unknown" - (16.75000:16.30000) Net:"Unknown"
+Distance  (16.75000:16.30000) Net:"Unknown" - (17.07490:16.62506) Net:"Unknown"
+Distance  (14.15000:16.30000) Net:"Unknown" - (14.47495:16.62506) Net:"Unknown"
+Distance  (16.10000:15.65000) Net:"Unknown" - (16.42491:15.97508) Net:"Unknown"
+Distance  (16.42491:15.97508) Net:"Unknown" - (16.75000:15.65000) Net:"Unknown"
+Distance  (16.10000:15.00000) Net:"Unknown" - (16.42491:15.32509) Net:"Unknown"
+Distance  (16.10000:15.00000) Net:"Unknown" - (16.42491:14.67510) Net:"Unknown"
+Distance  (15.77492:14.67510) Net:"Unknown" - (16.10000:15.00000) Net:"Unknown"
+Distance  (15.77492:15.32509) Net:"Unknown" - (16.10000:15.65000) Net:"Unknown"
+Distance  (16.75000:15.00000) Net:"Unknown" - (17.07490:15.32509) Net:"Unknown"
+Distance  (16.42491:14.67510) Net:"Unknown" - (16.75000:15.00000) Net:"Unknown"
+Distance  (16.75000:15.00000) Net:"Unknown" - (17.07490:14.67510) Net:"Unknown"
+Distance  (16.10000:15.65000) Net:"Unknown" - (16.42491:15.32509) Net:"Unknown"
+Distance  (16.42491:15.32509) Net:"Unknown" - (16.75000:15.65000) Net:"Unknown"
+Distance  (14.80000:15.65000) Net:"Unknown" - (15.12494:15.97508) Net:"Unknown"
+Distance  (14.47495:15.32509) Net:"Unknown" - (14.80000:15.65000) Net:"Unknown"
+Distance  (14.80000:15.00000) Net:"Unknown" - (15.12494:15.32509) Net:"Unknown"
+Distance  (14.80000:15.00000) Net:"Unknown" - (15.12494:14.67510) Net:"Unknown"
+Distance  (14.15000:14.35000) Net:"Unknown" - (14.47495:14.67510) Net:"Unknown"
+Distance  (16.75000:16.95000) Net:"Unknown" - (17.07490:16.62506) Net:"Unknown"
+Distance  (16.75000:16.95000) Net:"Unknown" - (17.07490:17.27505) Net:"Unknown"
+Distance  (16.42491:17.27505) Net:"Unknown" - (16.75000:16.95000) Net:"Unknown"
+Distance  (16.10000:16.95000) Net:"Unknown" - (16.42491:16.62506) Net:"Unknown"
+Distance  (16.75000:14.35000) Net:"Unknown" - (17.07490:14.67510) Net:"Unknown"
+Distance  (16.75000:14.35000) Net:"Unknown" - (17.07490:14.02512) Net:"Unknown"
+Distance  (16.42491:14.02512) Net:"Unknown" - (16.75000:14.35000) Net:"Unknown"
+Distance  (15.77492:17.27505) Net:"Unknown" - (16.10000:16.95000) Net:"Unknown"
+Distance  (16.10000:16.95000) Net:"Unknown" - (16.42491:17.27505) Net:"Unknown"
+Distance  (15.45000:16.95000) Net:"Unknown" - (15.77492:16.62506) Net:"Unknown"
+Distance  (15.12494:16.62506) Net:"Unknown" - (15.45000:16.95000) Net:"Unknown"
+Distance  (15.45000:16.95000) Net:"Unknown" - (15.77492:17.27505) Net:"Unknown"
+Distance  (17.72488:17.27505) Net:"Unknown" - (18.05000:16.95000) Net:"Unknown"
+Distance  (22.75000:16.25000) Net:"Unknown" - (22.75000:16.75000) Net:"Unknown"
+Distance  (9.92505:17.92503) Net:"Unknown" - (10.24900:18.25000) Net:"Unknown"
+Distance  (9.92505:18.57502) Net:"Unknown" - (10.24900:18.25000) Net:"Unknown"
+Distance  (10.24900:18.25000) Net:"Unknown" - (10.57504:18.57502) Net:"Unknown"
+Distance  (12.19900:18.25000) Net:"Unknown" - (12.52499:18.57502) Net:"Unknown"
+Distance  (11.54900:18.90000) Net:"Unknown" - (11.87501:19.22501) Net:"Unknown"
+Distance  (11.22502:18.57502) Net:"Unknown" - (11.54900:18.90000) Net:"Unknown"
+Distance  (11.22502:19.22501) Net:"Unknown" - (11.54900:18.90000) Net:"Unknown"
+Distance  (11.87501:18.57502) Net:"Unknown" - (12.19900:18.25000) Net:"Unknown"
+Distance  (11.54900:18.25000) Net:"Unknown" - (11.87501:18.57502) Net:"Unknown"
+Distance  (11.22502:19.22501) Net:"Unknown" - (11.54900:19.55000) Net:"Unknown"
+Distance  (11.87501:17.92503) Net:"Unknown" - (12.19900:18.25000) Net:"Unknown"
+Distance  (13.17498:17.92503) Net:"Unknown" - (13.50000:18.25000) Net:"Unknown"
+Distance  (13.17498:18.57502) Net:"Unknown" - (13.50000:18.25000) Net:"Unknown"
+Distance  (13.50000:18.25000) Net:"Unknown" - (13.82497:17.92503) Net:"Unknown"
+Distance  (13.50000:18.25000) Net:"Unknown" - (13.82497:18.57502) Net:"Unknown"
+Distance  (11.22502:17.92503) Net:"Unknown" - (11.54900:18.25000) Net:"Unknown"
+Distance  (11.22502:18.57502) Net:"Unknown" - (11.54900:18.25000) Net:"Unknown"
+Distance  (10.89900:18.25000) Net:"Unknown" - (11.22502:18.57502) Net:"Unknown"
+Distance  (17.07490:17.92503) Net:"Unknown" - (17.40000:18.25000) Net:"Unknown"
+Distance  (15.12494:17.92503) Net:"Unknown" - (15.45000:18.25000) Net:"Unknown"
+Distance  (15.45000:18.25000) Net:"Unknown" - (15.77492:17.92503) Net:"Unknown"
+Distance  (15.45000:18.25000) Net:"Unknown" - (15.77492:18.57502) Net:"Unknown"
+Distance  (17.07490:19.22501) Net:"Unknown" - (17.40000:19.55000) Net:"Unknown"
+Distance  (14.15000:18.25000) Net:"Unknown" - (14.47495:17.92503) Net:"Unknown"
+Distance  (15.77492:17.92503) Net:"Unknown" - (16.10000:17.60000) Net:"Unknown"
+Distance  (15.45000:17.60000) Net:"Unknown" - (15.77492:17.92503) Net:"Unknown"
+Distance  (14.15000:18.25000) Net:"Unknown" - (14.47495:18.57502) Net:"Unknown"
+Distance  (17.07490:18.57502) Net:"Unknown" - (17.40000:18.25000) Net:"Unknown"
+Distance  (17.07490:18.57502) Net:"Unknown" - (17.40000:18.90000) Net:"Unknown"
+Distance  (17.40000:18.90000) Net:"Unknown" - (17.72488:19.22501) Net:"Unknown"
+Distance  (17.40000:18.25000) Net:"Unknown" - (17.72488:18.57502) Net:"Unknown"
+Distance  (17.40000:18.90000) Net:"Unknown" - (17.72488:18.57502) Net:"Unknown"
+Distance  (12.00000:23.80000) Net:"Unknown" - (12.47700:23.55500) Net:"Unknown"
+Distance  (11.48000:23.97500) Net:"Unknown" - (12.00000:23.80000) Net:"Unknown"
+Distance  (4.67700:24.93500) Net:"Unknown" - (5.23200:24.93500) Net:"Unknown"
+Distance  (8.32200:24.79000) Net:"Unknown" - (8.87700:24.79000) Net:"Unknown"
+Distance  (12.80000:26.10000) Net:"Unknown" - (13.19900:26.40000) Net:"Unknown"
+Distance  (13.19900:26.40000) Net:"Unknown" - (13.60000:26.10000) Net:"Unknown"
+Distance  (12.40000:26.40000) Net:"Unknown" - (12.80000:26.10000) Net:"Unknown"
+Distance  (14.40000:26.10000) Net:"Unknown" - (14.80000:26.40000) Net:"Unknown"
+Distance  (15.50000:24.75000) Net:"Unknown" - (16.00000:24.90000) Net:"Unknown"
+Distance  (11.87501:10.77519) Net:"Unknown" - (12.19900:10.45000) Net:"Unknown"
+Distance  (10.89900:10.45000) Net:"Unknown" - (11.22502:10.77519) Net:"Unknown"
+Distance  (10.24900:10.45000) Net:"Unknown" - (10.57504:10.77519) Net:"Unknown"
+Distance  (9.27506:10.77519) Net:"Unknown" - (9.60000:10.45000) Net:"Unknown"
+Distance  (9.92505:10.77519) Net:"Unknown" - (10.24900:10.45000) Net:"Unknown"
+Distance  (9.60000:10.45000) Net:"Unknown" - (9.92505:10.77519) Net:"Unknown"
+Distance  (10.24900:13.70000) Net:"Unknown" - (10.57504:13.37513) Net:"Unknown"
+Distance  (14.47495:10.77519) Net:"Unknown" - (14.80000:10.45000) Net:"Unknown"
+Distance  (14.15000:11.10000) Net:"Unknown" - (14.47495:10.77519) Net:"Unknown"
+Distance  (10.57504:15.32509) Net:"Unknown" - (10.89900:15.65000) Net:"Unknown"
+Distance  (10.57504:15.32509) Net:"Unknown" - (10.89900:15.00000) Net:"Unknown"
+Distance  (10.57504:15.97508) Net:"Unknown" - (10.89900:15.65000) Net:"Unknown"
+Distance  (10.57504:15.97508) Net:"Unknown" - (10.89900:16.30000) Net:"Unknown"
+Distance  (10.57504:16.62506) Net:"Unknown" - (10.89900:16.30000) Net:"Unknown"
+Distance  (10.57504:14.67510) Net:"Unknown" - (10.89900:14.35000) Net:"Unknown"
+Distance  (10.57504:14.02512) Net:"Unknown" - (10.89900:14.35000) Net:"Unknown"
+Distance  (10.57504:14.67510) Net:"Unknown" - (10.89900:15.00000) Net:"Unknown"
+Distance  (10.57504:17.92503) Net:"Unknown" - (10.89900:18.25000) Net:"Unknown"
+Distance  (10.57504:18.57502) Net:"Unknown" - (10.89900:18.25000) Net:"Unknown"
+Distance  (15.77492:17.27505) Net:"Unknown" - (16.10000:17.60000) Net:"Unknown"
+Distance  (16.10000:17.60000) Net:"Unknown" - (16.42491:17.27505) Net:"Unknown"
+Distance  (14.15000:16.95000) Net:"Unknown" - (14.47495:17.27505) Net:"Unknown"
+Distance  (15.12494:17.27505) Net:"Unknown" - (15.45000:17.60000) Net:"Unknown"
+Distance  (15.45000:17.60000) Net:"Unknown" - (15.77492:17.27505) Net:"Unknown"
+Distance  (7.52000:20.44500) Net:"Unknown" - (7.52000:21.00000) Net:"Unknown"
+Distance  (13.82497:14.02512) Net:"Unknown" - (14.15000:13.70000) Net:"Unknown"
+Distance  (14.15000:13.70000) Net:"Unknown" - (14.47495:14.02512) Net:"Unknown"
+Distance  (13.82497:13.37513) Net:"Unknown" - (14.15000:13.70000) Net:"Unknown"
+Distance  (13.82497:16.62506) Net:"Unknown" - (14.15000:16.30000) Net:"Unknown"
+Distance  (13.82497:15.97508) Net:"Unknown" - (14.15000:15.65000) Net:"Unknown"
+Distance  (13.82497:14.02512) Net:"Unknown" - (14.15000:14.35000) Net:"Unknown"
+Distance  (16.42491:14.02512) Net:"Unknown" - (16.75000:13.70000) Net:"Unknown"
+Distance  (13.82497:14.67510) Net:"Unknown" - (14.15000:14.35000) Net:"Unknown"
+Distance  (13.82497:16.62506) Net:"Unknown" - (14.15000:16.95000) Net:"Unknown"
+Distance  (13.82497:17.27505) Net:"Unknown" - (14.15000:16.95000) Net:"Unknown"
+Distance  (9.92505:14.02512) Net:"Unknown" - (10.24900:13.70000) Net:"Unknown"
+Distance  (10.24900:13.70000) Net:"Unknown" - (10.57504:14.02512) Net:"Unknown"
+Distance  (13.82497:10.77519) Net:"Unknown" - (14.15000:10.45000) Net:"Unknown"
+Distance  (13.82497:10.77519) Net:"Unknown" - (14.15000:11.10000) Net:"Unknown"
+Distance  (13.82497:17.92503) Net:"Unknown" - (14.15000:18.25000) Net:"Unknown"
+Distance  (13.82497:18.57502) Net:"Unknown" - (14.15000:18.25000) Net:"Unknown"
+-----------------------------------------
+Pad To Pad     : min. Clearance: 0.1 mm.
+Pass_p         : DEFAULT
+Layer          : L1:comp
+Time to check -  0:00
+Number of violations : 243
+=============  END DRC Run  =============
+
+
+Design         : c:\1\eunsung\imx1050-max96717f-20240318land_cut_execute.pcb
+Start Time/Date: Mon Mar 25 10:37:12 2024
+End   Time/Date: Mon Mar 25 10:37:15 2024
+Total Time -  0:03
+>>>>>>>>>>>> END report file <<<<<<<<<<<<
+>
+>
+>   END OF PREVIOUS FILE
+>
+>
+>>>>>>>>>>>> DRC report file <<<<<<<<<<<<
+Design         : 
+Time/Date      : Sat Jan 27 10:45:10 2024
+Units          : Millimeters
+==========  DRC Rules for RUN  ==========
+Track To Track : min. Clearance: 5 mm.
+Pass_p         : DEFAULT
+Layer          : L2:Layer_1
+Start Time     : Sat Jan 27 10:45:10 2024
+
+-----------------------------------------
+Distance  Line:(-54.83550:-18.05700), (262.33560:54.10670)  Net:"Unknown" -
+  Line:(225.24120:-39.38510), (210.05520:36.54450)  Net:"Unknown"
+Distance  Line:(-54.83550:-18.05700), (262.33560:54.10670)  Net:"Unknown" -
+  Line:(225.24120:-39.38510), (210.05520:36.54450)  Net:"Unknown"
+-----------------------------------------
+Track To Track : min. Clearance: 5 mm.
+Pass_p         : DEFAULT
+Layer          : L2:Layer_1
+Time to check -  0:00
+Number of violations : 2
+=============  END DRC Run  =============
+
+==========  DRC Rules for RUN  ==========
+Track To Pad   : min. Clearance: 5 mm.
+Pass_p         : DEFAULT
+Layer          : L2:Layer_1
+Start Time     : Sat Jan 27 10:45:10 2024
+
+-----------------------------------------
+-----------------------------------------
+Track To Pad   : min. Clearance: 5 mm.
+Pass_p         : DEFAULT
+Layer          : L2:Layer_1
+Time to check -  0:00
+Number of violations : 0
+=============  END DRC Run  =============
+
+==========  DRC Rules for RUN  ==========
+Pad To Pad     : min. Clearance: 5 mm.
+Pass_p         : DEFAULT
+Layer          : L2:Layer_1
+DCode Filter   : +
+Start Time     : Sat Jan 27 10:45:10 2024
+
+-----------------------------------------
+-----------------------------------------
+Pad To Pad     : min. Clearance: 5 mm.
+Pass_p         : DEFAULT
+Layer          : L2:Layer_1
+Time to check -  0:00
+Number of violations : 0
+=============  END DRC Run  =============
+
+
+Design         : 
+Start Time/Date: Sat Jan 27 10:45:10 2024
+End   Time/Date: Sat Jan 27 10:45:10 2024
+Total Time -  0:00
+>>>>>>>>>>>> END report file <<<<<<<<<<<<

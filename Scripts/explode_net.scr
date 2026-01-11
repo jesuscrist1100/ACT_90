@@ -1,0 +1,7 @@
+;;== Explode net
+layer_alloff@ 0
+explode_net@
+edit_selectall2@
+explode_FillCustPoly@ -1
+back@
+

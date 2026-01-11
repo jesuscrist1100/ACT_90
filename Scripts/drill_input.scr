@@ -1,0 +1,43 @@
+;;== Drill data input
+;;== Drill layer
+drill_name$ = db_dir$ + "drill"
+if fileexists(drill_name$) = 1 then
+	drill_layer% = blanklayer!
+	import_name$ = db_dir$ + "drill"
+	setup_fmtunit@ 1,1
+	setup_fmtdigits@ 1,3,3
+	nc_add_table@ 3
+	nc_import_drill_pl@ drill_layer%,0,import_name$
+	if dbname! = orgfile$ then kill import_name$
+end if
+
+if build_up% = 1 then
+	;;== BVH Drill layer
+	for bd% = 1 to 50
+		drill_name$ = db_dir$ + bvh_drill$(bd%)
+		if fileexists(drill_name$) = 1 then
+			bvh_drill%(bd%) = blanklayer!
+			import_name$ = drill_name$
+			setup_fmtunit@ 1,1
+			setup_fmtdigits@ 1,3,3
+			nc_add_table@ 3
+			nc_import_drill_pl@ bvh_drill%(bd%),0,import_name$
+			if dbname! = orgfile$ then kill import_name$
+		end if
+	next
+
+	;;== IVH Drill layer
+	for id% = inn_layer_min% to ivh_comp%
+		drill_name$ = db_dir$ + ivh_drill$(id%)
+		if fileexists(drill_name$) = 1 then
+			ivh_drill%(id%) = blanklayer!
+			import_name$ = drill_name$
+			setup_fmtunit@ 1,1
+			setup_fmtdigits@ 1,3,3
+			nc_add_table@ 3
+			nc_import_drill_pl@ ivh_drill%(id%),0,import_name$
+			if dbname! = orgfile$ then kill import_name$
+		end if
+	next
+end if
+util_camed@

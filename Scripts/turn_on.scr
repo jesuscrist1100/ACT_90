@@ -1,0 +1,254 @@
+;;== Net check
+;;== Inithalize
+!include "c:\act_60\scr(main)\company_file_load.scr"
+net_list_checker% = 1
+net_check_folder$ = "C:\ACT_90\netcheck\"
+mkdir net_check_folder$
+net_check_folder$ = "C:\ACT_90\netcheck\" + company_name$ + "\"
+mkdir net_check_folder$
+
+if auto_mode% = 0 then slave_mode% = 0
+
+if slave_mode% = 1 then
+	workfile$ = db_name$
+	orgfile$ = db_dir$ + "bbt_" + model_name$ + ".cam"
+elseif slave_mode% = 0 then
+	orgfile$ = "c:\1"
+	workfile$ = "c:\1"
+	openform #1,60,5, "Data 위치", character, ok
+		addform #1,2,1,"원    본 File",getopenfilename, orgfile$,"*.*"
+		addform #1,2,2,"작 업 본 File",getopenfilename, workfile$,"*.*"
+	displayform #1
+	deleteform #1
+end if
+
+orgfile$ = lcase$(orgfile$)
+len% = len (orgfile$)
+ok% = 1
+for i% = 1 to len%
+	j$ = mid$ (orgfile$, i%, 1)
+	if j$ = "\" then
+		dir_end% = i%
+		to_start% = i% + 1
+	elseif j$ = "." then
+		comma% = i%
+		to_end% = comma% - to_start%
+	end if
+next
+
+db_dir$ = left$ (orgfile$, dir_end%)
+model$ = mid$ (orgfile$, to_start%, to_end%)
+model_name$ = ucase$(model$)
+pcb_name$ = right$(workfile$,3)
+
+source_folder$ = db_dir$
+
+net_check_folder$ = "C:\ACT_90\netcheck\" + company_name$ + "\" + model_name$ + "\"
+mkdir net_check_folder$
+net_orgfile$ = net_check_folder$ + model_name$ + "." + pcb_name$
+
+workfile$ = lcase$(workfile$)
+len% = len (workfile$)
+ok% = 1
+for i% = 1 to len%
+	j$ = mid$ (workfile$, i%, 1)
+	if j$ = "\" then
+		dir_end% = i%
+		to_start% = i% + 1
+	elseif j$ = "." then
+		comma% = i%
+		to_end% = comma% - to_start%
+	end if
+next
+db_dir$ = left$ (workfile$, dir_end%)
+model$ = mid$ (workfile$, to_start%, to_end%)
+model_name$ = ucase$(model$)
+pcb_name$ = right$(workfile$,3)
+net_workfile$ = net_check_folder$ + model_name$ + "." + pcb_name$
+
+;;=== DATA CONFIRM
+working$ = "work_normal_net"
+!include "C:\ACT_90\Scripts\load_pcb.scr"
+
+setsaveasfile@ net_workfile$
+workfile$ = net_workfile$
+
+!include "C:\ACT_60\Scr(main)\inithalize.scr"
+!include "C:\ACT_60\Scr(main)\dbname.scr"
+
+messege_1$ = "Net Check"
+progress_text_file$ = temp_export_dir$ + model_name$ + "_progress_text_file"
+messege_2$ = "Net Check start"
+!include "c:\act_60\scr(main)\write_process_text.scr"
+
+if slave_mode% = 0 then
+	if signal_min_width$ = "" then
+		signal_min_width$ = "0.09"
+		;;;; == 나중에 DRC 도 넷체크에서 돌아가도록 하기위한 변수
+		drc_q$ = "0.08"  
+	end if
+
+	messege$ = "최소회로:(TOz=0.07, HOz=0.09, 1Oz=0.14, 2Oz=0.2 3,4Oz=0.39)"
+	openform #1,55,4, "모델명 & 최소회로", character, ok
+		addform #1,1,0, "모 델 명 : ", Input, model_name$
+		addform #1,1,1, "최소회로 : ", Input, signal_min_width$,7
+	 	addform #1,1,2, messege$, Print
+	displayform #1
+	deleteform #1
+end if
+
+model_name$ = ucase$ (model_name$)
+signal_min_width# = val(signal_min_width$)
+
+!include "C:\ACT_60\Scr(main)\day.scr"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\board_attrib.scr"
+!include "C:\ACT_60\Scr(main)\layup_dim.scr"
+!include "C:\ACT_60\Scr(main)\layer_control.scr"
+!include "c:\act_60\scr(main)\cam_info_create.scr"
+!include "c:\act_60\scr(main)\check_pcb_size.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_load.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_create.scr"
+
+!include "C:\ACT_90\Scripts\composite_id_counter.scr"
+!include "C:\ACT_90\Scripts\slot_2_pth.scr"
+
+!include "C:\ACT_90\Scripts\drill_export.scr"
+!include "C:\ACT_90\Scripts\delete_trash_layer.scr"
+
+!include "C:\ACT_60\Scr(main)\drl_info.scr"
+!include "C:\ACT_90\Scripts\drill_share.scr"
+!include "C:\ACT_60\Scr(main)\composite.scr"
+!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+;;!include "C:\ACT_90\Scripts\check_outline_min_dist.scr"
+
+working$ = "layer_pcb_work"
+!include "C:\ACT_90\Scripts\save_layer_pcb.scr"
+
+working$ = "layer_pcb_one_work"
+
+!include "C:\ACT_90\Scripts\composite_to_layer.scr"
+working$ = "merge_pcb_work"
+!include "C:\ACT_90\Scripts\merge_pcb.scr"
+aptable_compress@
+update_dcodebar@
+
+working$ = "work_normal_net"
+
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layer_control.scr"
+!include "C:\ACT_90\Scripts\layer_type.scr"
+!include "C:\ACT_60\Scr(main)\netlist_extract.scr"
+!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+;;=== CREATING ORG FILE NET
+working$ = "org_normal_net"
+
+!include "C:\ACT_90\Scripts\load_pcb.scr"
+setsaveasfile@ net_orgfile$
+orgfile$ = net_orgfile$
+
+!include "C:\ACT_60\Scr(main)\inithalize.scr"
+
+!include "C:\ACT_60\Scr(main)\dbname.scr"
+
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layer_control.scr"
+!include "c:\act_60\scr(main)\cam_info_create.scr"
+!include "c:\act_60\scr(main)\check_pcb_size.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_load.scr"
+!include "C:\ACT_60\Scr(main)\gnd_info_create.scr"
+
+!include "C:\ACT_90\Scripts\delete_drill_layer.scr"
+!include "C:\ACT_90\Scripts\remove_out_contour.scr"
+!include "C:\ACT_90\Scripts\drill_input.scr"
+!include "C:\ACT_60\Scr(main)\drl_info.scr"
+
+!include "C:\ACT_90\Scripts\drill_share.scr"
+!include "C:\ACT_60\Scr(main)\composite.scr"
+!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+working$ = "layer_pcb_org"
+!include "C:\ACT_90\Scripts\save_layer_pcb.scr"
+
+working$ = "layer_pcb_one_org"
+!include "C:\ACT_90\Scripts\composite_to_layer.scr"
+
+working$ = "merge_pcb_org"
+!include "C:\ACT_90\Scripts\merge_pcb.scr"
+
+aptable_compress@
+update_dcodebar@
+
+working$ = "org_normal_net"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layer_control.scr"
+
+!include "C:\ACT_90\Scripts\layer_type.scr"
+!include "C:\ACT_60\Scr(main)\netlist_extract.scr"
+!include "C:\ACT_90\Scripts\export_net.scr"
+!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+;;!include "C:\ACT_90\Scripts\check_minwidth.scr"
+
+;;!include "C:\ACT_90\Scripts\check_drc.scr"
+
+;;=== NET ERROR REPORT
+working$ = "error_capture"
+!include "C:\ACT_90\Scripts\load_pcb.scr"
+
+error_name$ = "netcheck_1."
+!include "C:\ACT_90\Scripts\compare_net.scr"
+!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+delete_pro$ = "import"
+!include "C:\ACT_90\Scripts\delete.scr"
+
+;;=== CHECK NET UNDER signal_min_width$
+working$ = "work_error_capture"
+!include "C:\ACT_90\Scripts\load_pcb.scr"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layer_control.scr"
+
+!include "C:\ACT_90\Scripts\explode_net.scr"
+!include "C:\ACT_90\Scripts\merged_data_create.scr"
+!include "C:\ACT_60\Scr(main)\layermax.scr"
+!include "C:\ACT_60\Scr(main)\layer_control.scr"
+
+!include "C:\ACT_90\Scripts\layer_type.scr"
+!include "C:\ACT_60\Scr(main)\netlist_extract.scr"
+!include "C:\ACT_90\Scripts\export_net.scr"
+!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+!include "C:\ACT_90\Scripts\export_net.scr"
+
+working$ = "mg_error_capture"
+!include "C:\ACT_90\Scripts\load_pcb.scr"
+
+error_name$ = "netcheck_2."
+!include "C:\ACT_90\Scripts\compare_net.scr"
+!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+delete_pro$ = "import"
+!include "C:\ACT_90\Scripts\delete.scr"
+
+;;=== CREATING REPORT
+delete_pro$ = "all_trash"
+!include "C:\ACT_90\Scripts\delete.scr"
+
+;;!include "C:\ACT_90\Scripts\net_report.scr"
+
+;;== 슬레이브 작업 파일 완성 되었음을 알림
+if slave_mode% = 1 then
+	work_done_file$ = "C:\CAM\SLAVE\" + model_name$ + ".work_done"
+	open work_done_file$ for output as #1
+		print #1, ""
+	close #1
+end if
+
+messege_1$ = ""
+messege_2$ = "Net Check Done"
+!include "c:\act_60\scr(main)\write_process_text.scr"
+
+print "Net Check Done"

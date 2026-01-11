@@ -1,0 +1,3 @@
+
+; DstCAM350() is the CAM350 Cross Probe Startup
+load( "c:\\pcbenv\\DstCxi.il") 

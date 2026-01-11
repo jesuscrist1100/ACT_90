@@ -1,0 +1,30 @@
+;;== Merged_data create
+aptable_compress@
+update_dcodebar@
+
+setlayer@ out_layer%
+layer_alloff@ 1
+
+for i% = 1 to 2
+	if i% = 1 then
+		if outer%(i%) <> 1000 then
+			layer% = outer%(i%)
+			layer$ = outer$(i%)
+			!include "C:\ACT_90\Scripts\polygon_under.scr"
+		end if
+	elseif i% = 2 and layer_max% <> 1 then
+		if outer%(i%) <> 1000 then
+			layer% = outer%(i%)
+			layer$ = outer$(i%)
+			!include "C:\ACT_90\Scripts\polygon_under.scr"
+		end if
+	end if
+next
+
+if layer_max% > 3 then
+	for i% = inn_layer_min% to inn_layer_max%
+		layer% = inner%(i%)
+		layer$ = inner$(i%)
+		!include "C:\ACT_90\Scripts\polygon_under.scr"
+	next
+end if

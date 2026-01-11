@@ -1,0 +1,31 @@
+;;== delete_trash_layer
+for current_layer% = 0 to highestlayer!
+	setlayer@ current_layer%
+	current_layer_name$ = layername!
+	delete% = 1
+	if layer_max% > 3 then
+		for layer_counter% = inn_layer_min% to inn_layer_max%
+			if current_layer_name$ = inner$(layer_counter%) then delete% = 0
+			for counter% = 1 to compo_max%
+				if current_layer_name$ = inner_compo$(layer_counter%, counter%) then delete% = 0
+			next
+		next
+	end if
+	for layer% = 1 to 2
+		if current_layer_name$ = outer$(layer%) then delete% = 0
+		for counter% = 1 to compo_max%
+			if current_layer_name$ = outer_compo$(layer%, counter%) then delete% = 0
+		next
+	next
+	if current_layer_name$ = out_layer$ then delete% = 0
+	if current_layer_name$ = drill_layer$ then delete% = 0
+	if build_up% = 1 then
+		for bb% = 1 to 50
+			if current_layer_name$ = bvh_drill$(bb%) then delete% = 0
+		next
+		for iivh% = inn_layer_min% to ivh_comp%
+			if current_layer_name$ = ivh_drill$(iivh%) then delete% = 0
+		next
+	end if
+	if delete% = 1 then edit_removelyr@ current_layer%
+next

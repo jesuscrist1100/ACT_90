@@ -1,0 +1,193 @@
+;;== Composite to one layer
+if dbname! = workfile$ then	color% = 0
+if dbname! = orgfile$ then color% = 2
+
+for i% = 1 to 2
+	if outer%(i%) <> 1000 then
+		layer$ = outer$(i%)
+		!include "C:\ACT_90\Scripts\load_pcb.scr"
+
+		setlayer@ outer%(i%)
+		layer_alloff@ 1
+		temp_layer1% = highestlayer! + 1
+		edit_layer@ temp_layer1%,color%,color%,4,0,"temp1"
+
+		edit_copy@
+			seteditdraw@ 0
+			seteditdrill@ 0
+			seteditmill@ 0
+			edit_selectall2@
+			edit_selectall2@
+			setcoplayer@ temp_layer1%,1
+			copy_to_layer@
+		back@
+
+		point_dcode% = blankdcode!
+		edit_aperture@ point_dcode%,1,0.1,0.1,point_dcode%,""
+
+		setlayer@ temp_layer1%
+		layer_alloff@ 1
+		change_dcode@
+			seteditdraw@ 1
+			seteditflash@ 1
+			edit_selectall2@
+			edit_chgdcode@ point_dcode%
+		back@
+
+		temp_layer2% = highestlayer! + 1
+		edit_layer@ temp_layer2%,color%,color%,4,0,"temp2"
+
+		setlayer@ outer%(i%)
+		layer_alloff@ 1
+
+		edit_compo_bkg@ compo_id_outer%(i%),-1
+		edit_compo@ compo_id_outer%(i%),0,outer%(i%),1
+		for j% = 1 to 10
+			if outer_compo(i%,j%) <> 1000 then
+				if j% mod 2 = 1 then
+					pol% = -1
+				elseif j% mod 2 = 0 then
+					pol% = 1
+				end if
+				edit_compo@ compo_id_outer%(i%),j,outer_compo%(i%, j%),pol%
+			end if
+		next
+
+		composite2layer@ compo_id_outer%(i%),temp_layer2%,0,1
+		edit_layer@ temp_layer2%,color%,color%,4,0,"temp2"
+
+		setlayer@ temp_layer1%
+		layer_alloff@ 1
+		edit_copy@
+			edit_selectall2@
+			setcoplayer@ temp_layer2%,1
+			copy_to_layer@
+		back@
+
+		setlayer@ temp_layer2%
+		layer_alloff@ 1
+		!include "C:\ACT_90\Scripts\remove_out_contour.scr"
+
+		setlayer@ outer%(i%)
+		layer_alloff@ 1
+		edit_delete@
+			edit_selectall2@
+			delete_edits@ 4,1
+		back@
+
+		;; temp2 를 회로층으로 변경 void polygon 문제 제거됨. 2025.05.02
+		edit_layer@ temp_layer2%,15,15,6,1,outer$(i%)
+		;;setlayer@ temp_layer2%
+		;;layer_alloff@ 1
+		;;edit_copy@
+		;;	edit_selectall2@
+		;;	setcoplayer@ outer%(i%),1
+		;;	copy_to_layer@
+		;;back@
+		edit_removelyr@ temp_layer1%
+		edit_removelyr@ outer%(i%)
+		for j% = 1 to 10
+			if outer_compo%(i%, j%) <> 1000 then
+				edit_removelyr@ outer_compo%(i%, j%)
+			end if
+		next
+		layer_renumber@
+
+		!include "C:\ACT_90\Scripts\save_pcb.scr"
+
+	end if
+next
+
+if layer_max% > 3 then
+	for i% = inn_layer_min% to inn_layer_max%
+		if inner%(i%) <> 1000 then
+			layer$ = inner$(i%)
+			!include "C:\ACT_90\Scripts\load_pcb.scr"
+
+			setlayer@ inner%(i%)
+			layer_alloff@ 1
+
+			temp_layer1% = highestlayer! + 1
+			edit_layer@ temp_layer1%,color%,color%,4,0,"temp1"
+
+			edit_copy@
+				seteditdraw@ 0
+				seteditdrill@ 0
+				seteditmill@ 0
+				edit_selectall2@
+				edit_selectall2@
+				setcoplayer@ temp_layer1%,1
+				copy_to_layer@
+			back@
+
+			point_dcode% = blankdcode!
+			edit_aperture@ point_dcode%,1,0.1,0.1,point_dcode%,""
+
+			setlayer@ temp_layer1%
+			layer_alloff@ 1
+			change_dcode@
+				seteditdraw@ 1
+				seteditflash@ 1
+				edit_selectall2@
+				edit_chgdcode@ point_dcode%
+			back@
+
+			temp_layer2% = highestlayer! + 1
+			edit_layer@ temp_layer2%,color%,color%,4,0,"temp2"
+
+			setlayer@ inner%(i%)
+			layer_alloff@ 1
+			edit_compo_bkg@ compo_id_inn%(i%),-1
+			edit_compo@ compo_id_inn%(i%),0,inner%(i%),1
+
+			for j% = 1 to 10
+				if inner_compo(i%,j%) <> 1000 then
+					if j% mod 2 = 1 then
+						pol% = -1
+					elseif j% mod 2 = 0 then
+						pol% = 1
+					end if
+					edit_compo@ compo_id_inn%(i%),j%,inner_compo%(i%, j%),pol%
+				end if
+			next
+
+			composite2layer@ compo_id_inn%(i%),temp_layer2%,0,1
+			edit_layer@ temp_layer2%,color%,color%,4,0,"temp2"
+
+			setlayer@ temp_layer1%
+			layer_alloff@ 1
+			edit_copy@
+				edit_selectall2@
+				setcoplayer@ temp_layer2%,1
+				copy_to_layer@
+			back@
+
+			setlayer@ inner%(i%)
+			layer_alloff@ 1
+			edit_delete@
+				edit_selectall2@
+				delete_edits@ 4,1
+			back@
+
+			edit_layer@ temp_layer2%,15,15,6,1,inner$(i%)
+
+			;;setlayer@ temp_layer2%
+			;;layer_alloff@ 1
+			;;edit_copy@
+			;;	edit_selectall2@
+			;;	setcoplayer@ inner%(i%),1
+			;;	copy_to_layer@
+			;;back@
+
+			edit_removelyr@ temp_layer1%
+			edit_removelyr@ inner%(i%)
+			for j% = 1 to 10
+				if inner_compo%(i%, j%) <> 1000 then
+					edit_removelyr@ inner_compo%(i%, j%)
+				end if
+			next
+			layer_renumber@
+			!include "C:\ACT_90\Scripts\save_pcb.scr"
+		end if
+	next
+end if

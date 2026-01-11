@@ -1,0 +1,21 @@
+;;== Composite ID counter
+composite_layer% = 0
+
+if layer_max% > 3 then
+	dim compo_id_inn%(inn_layer_min% to inn_layer_max%)
+	for i% = inn_layer_min% to inn_layer_max%
+		compo_id_inn%(i%) = composite_layer%
+		composite_layer% = composite_layer% + 1
+	next
+end if
+
+dim compo_id_outer%(1 to 2)
+for i% = 1 to 2
+	if i% = 1 and outer%(1) <> 1000 then
+		compo_id_outer%(1) = composite_layer%
+		composite_layer% = composite_layer% + 1
+	elseif i% = 2 and outer%(2) <> 1000 then
+		compo_id_outer%(2) = composite_layer%
+		composite_layer% = composite_layer% + 1
+	end if
+next

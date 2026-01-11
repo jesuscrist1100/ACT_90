@@ -1,0 +1,32 @@
+;;== drill share pth and unpth
+setlayer@ drill_layer%
+layer_alloff@ 1
+
+for i% = 1 to drill_ref_max%
+	if drill_pth$(i%) = "N" or drill_pth$(i%) = "N(G85)" or drill_pth$(i%) = "SN(G85)" then
+		nc_set_tool_plate@ drill_table%,drill_ref%(i%),2
+	elseif drill_pth$(i%) = "Y" or drill_pth$(i%) = "Y(G85)" or drill_pth$(i%) = "SY(G85)" or drill_pth$(i%) = "HPL" then
+		nc_set_tool_plate@ drill_table%,drill_ref%(i%),1
+	end if
+next
+
+if build_up% = 1 then
+	for bd% = 1 to 50
+		if bvh_drill%(bd%) <> 1000 then
+			setlayer@ bvh_drill%(bd%)
+			layer_alloff@ 1
+			for i% = 1 to bvh_ref_max%(bd%)
+				nc_set_tool_plate@ bvh_table%(bd%),i%,1
+			next
+		end if
+	next
+	for id% = inn_layer_min% to ivh_comp%
+		if ivh_drill%(id%) <> 1000 then
+			setlayer@ ivh_drill%(id%)
+			layer_alloff@ 1
+			for i% = 1 to ivh_ref_max%(id%)
+				nc_set_tool_plate@ ivh_table%(id%),i%,1
+			next
+		end if
+	next
+end if

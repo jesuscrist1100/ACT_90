@@ -1,0 +1,16 @@
+NAME INOREX
+FILE_EXTENSION APR
+
+VERSION 1
+UNIT MILS
+delimiter ,
+
+# Shape definitions:
+S_ROUND        CIRCLE
+S_ROUND        DONUT
+S_SQUARE       SQUARE
+
+# Line formats:
+FMT_ROUND      D$dcode $shape $xsize  $skipe
+FMT_SQUARE     D$dcode $shape $xsize  $skipe
+

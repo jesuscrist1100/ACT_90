@@ -1,0 +1,1182 @@
+               CAM350 Version 9.5.2 Readme File
+                      January 11, 2008
+
+
+Our ADDRESS and PHONE NUMBERS
+==============================
+DownStream Technologies, LLC
+225 Cedar Hill St St 33
+Marlborough, Massachusetts 01752-5900
+Phone: (508)970-0670
+Fax:   (508)481-0362
+
+Web Address: www.downstreamtech.com
+Licenses: licenses@downstreamtech.com
+Support: support@downstreamtech.com
+Sales: sales@downstreamtech.com
+
+
+SPECIFIC ISSUES (latest changes occur at the front of each list)
+================================================================
+
+NOTE: Startup files, CAMnt95.ini and CAM350.cam, are now stored in 
+the Windows standard Application Data folder.
+
+Windows XP: 
+ C:\Documents and Settings\xx\Application Data\DownStream Technologies\CAM350 9.5
+Windows Vista:
+ Desktop\xx\AppData\Roaming\ DownStream Technologies\CAM350 9.5
+WIndows 2000:
+ c:\Documents and Settings\xx\Application Data\DownStream Technologies\CAM350 9.5
+
+
+
+*** BUILD 226 ****
+
+FILE IMPORT
+-------------------
+
+Areas affected: Import DXF Data
+Symptoms: For certain DXF files, the File>Import>DXF commmand 
+reports errors with extents limits and fails to import the data.
+Reference number: 41395
+
+Areas affected: Import PADS
+Symptoms: For certain PADS ASCII files, the File>Import>CAD Data
+command reports errors with fonts and decal geometry and fails
+to import the data.
+Reference number: 41387
+
+Areas affected: Import Gerber Data
+Symptoms: For certain Gerber data files, the File>Import>Gerber Data 
+command may drop copper fills.
+Reference number: 40203,39710
+
+Areas affected: Import Gerber Data
+Symptoms: For certain Gerber data files, the File>Import>Gerber Data 
+command may fail to complete.
+Reference number: 40699,41608
+
+Areas affected: Import Gerber Data
+Symptoms: For certain Gerber data files, the File>Import>Gerber Data 
+command may incorrect converts arcs in polygon outlines.
+Reference number: 42501,42117,38554
+
+Areas affected: Import ODB++
+Symptoms: For certain ODB++ data files with reference designators with
+'&' character, the File>Import>ODB++ command may fail to complete.
+Reference number: 43264
+
+
+FILE EXPORT
+-------------------
+
+Areas affected: Export Gerber Data
+Symptoms: For certain Gerber data with complex overlap polygons, the
+File>EXport>Gerber Data command may drop raster polygons.
+Reference number: 41870,43322
+
+Areas affected: Export Panel Gerber Data
+Symptoms: When exporting Gerber Data for the Panel Editor, the scale
+checkbox for Symbol instance data does not work properly.
+Reference number: 43329
+
+Areas affected: Export Panel NC Data
+Symptoms: When exporting NC Data for Sieb&Meyer format, the reset
+command "XYM50M30" is missing from the beginning of each stepped
+pattern.
+Reference number: 43136
+
+EDIT COMMANDS
+-------------------
+
+Areas affected: Change Net Name
+Symptoms: The Change Net Name command may cause CAM350 to become
+unstable after the command merges nets as part of the command
+interaction.
+Reference number: 42693
+
+MACROS
+-------------------
+
+Areas affected: Explode Panel Frame playback
+Symptoms: The macro command to play back the exploding of panel 
+frames fails to complete.
+Reference number: 42520
+
+GUI
+-------------------
+
+Areas affected: CAM350 Startup time
+Symptoms: For a network license with a CADstar USB key attached to
+the client PC, CAM350 takes 5 minutes to start up and 5 minutes to
+perform license health check.
+Reference number: 42552
+
+TABLES
+-------------------
+
+Areas affected: Layer Table
+Symptoms: After setting noncontiguous layer order using
+Edit>Layers>Reorder command, the Tables>Layers command resets the
+layer order to be contiguous.
+Reference number: 42886
+
+UTILITIES
+-------------------
+
+Areas affected: CAMtek Interface
+Symptoms: The CAMtek INI file is not in a writeable folder for 
+the Vista operating system. It should be with the CAMNT95.ini 
+file in the Application Data folder.
+Reference number: 42795
+
+Areas affected: Convert Composite
+Symptoms: For certain composite layers, the command 
+Utilities>Convert Composite command may drop voids
+created from overlapping flashes.
+Reference number: 42712
+
+PANEL EDITOR
+-------------------
+
+Areas affected: File Merge Panel
+Symptoms: For certain .CAM files with Panel data, the command
+File>Merge Panel will fail to complete.
+Reference number: 42603
+
+
+
+*** BUILD 211 ****
+
+FILE IMPORT
+-------------------
+
+Areas affected: AutoImport Gerber and NC data
+Symptoms: For certain NC data files, the File>Import>AutoImport 
+command will not guess the correct m:n file precision.
+Reference number: 38634
+
+Areas affected: AutoImport Templates
+Symptoms: The AutoImport Templates allow you to select a layer type
+of NC_Secondary, but this layer type is not saved and not maintained
+later in the AutoImport process.
+Reference number: 38633
+
+Areas affected: AutoImport Templates
+Symptoms: The AutoImport Template dialogs shows file names, but the 
+column width is too small to show the typical file name lengths with 
+file extensions.
+Reference number: 38642
+
+MACROS
+-------------------
+
+Areas affected: Netlist Compare Playback
+Symptoms: There are no macro commands to play back the printing or
+saving of the Net Compare Errors report.
+Reference number: 38434
+
+GUI
+-------------------
+
+Areas affected: File > Setup > Paths
+Symptoms: The default Symbol path for the Panel Editor is not correct.
+Reference number: 39214
+
+LICENSING
+-------------------
+
+Areas affected: File > Setup > Licensing.
+Symptoms: When no valid license is present in the CAM350 directory, the 
+File > Setup > Licensing command will not display a proper host ID for 
+the user's PC.
+Reference number: 39204
+
+
+
+
+
+*** BUILD 208 ****
+
+FILE IMPORT
+-------------------
+
+Areas affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with flashes on top of SMT apertures,
+the File Import ODB++ command may drop the flashes not associated with
+the SMT pins.
+Reference number: 35315
+
+Areas affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with incorrect attributes for Symbols,
+the File Import ODB++ command may fail to complete.
+Reference number: 35164
+
+Areas affected: Importing ODB++ files
+Symptoms: For certain ODB++ files for the Pulsonix PCB Design CAD system,
+the File Import ODB++ command may fail to complete.
+Reference number: 37472,37398,37114,36820,35952
+
+Areas affected: Importing ODB++ files
+Symptoms: The File Import ODB++ command does not support Metric as default
+units for CAM350 File > New defaults.
+Reference number: 27696,37457
+
+Areas affected: Importing GENCAD files
+Symptoms: For certain GENCAD files with custom apertures, the File
+Import CAD Data command does not support custom apertures.
+Reference number: 34383, 34411
+
+Areas affected: Importing PADS ASCII files
+Symptoms: For certain PADS ASCII files with decal that define generic 
+layers for copper shapes, the File Import CAD Data command will
+fail to complete.
+Reference number: 35302,36065
+
+Areas affected: Imported PADS ASCII files
+Symptoms: For certain PADS ASCII files with teardrops on component 
+pads, the File Import CAD command may fail to complete.
+Reference number: 35596, 35728, 36739
+
+Areas affected: Imported PADS ASCII files
+Symptoms: For certain PADS ASCII files with pads that overlap a split
+plane area but has not thermal spokes, the pad may be dropped for the
+File Import CAD data command.
+Reference number: 36053
+
+Areas affected: Imported PADS ASCII files
+Symptoms: For certain PADS ASCII files True Type Font and stroke font 
+with varying justification and orientations, the resultant imported text
+may not align precisely with the Gerber output from PADS Layout.
+Reference number: 35950
+
+Areas affected: Import Gerber Files
+Symptoms: For certain Gerber files that have PADS Layout teardrops, 
+zero length draws are converted to flashes. This is undesirable for DRC
+Checks. A new INI file setting is created to control this behavior.
+Reference number: 36636
+
+Areas affected: Import Gerber Files
+Symptoms: For certain Gerber files from PADS Layout with raster polygons,
+the File Import Gerber Data command may drop fills for cutline polygons.
+Reference number: 38026
+
+Areas affected: Import Gerber Files
+Symptoms: The option for Converting Composite to single layers should be
+enabled by default for the File Import Gerber data command.
+Reference number: 37168
+
+Areas affected: Import Gerber Files
+Symptoms: For Gerber files with imprecise arc definitions, the "fix arc" 
+HTML messages cause performance degradation for Gerber import.
+Reference number: 37608
+
+Areas affected: Import Gerber Files
+Symptoms: For Gerber files with composite layers, the File Import 
+Gerber Data command may fail to complete.
+Reference number: 35967
+
+Areas affected: Import Zuken CADIF files
+Symptoms: The File Import CAD Data command for Zuken CADIF files is 
+configured to use the wrong directory for the CADIF resources definition,
+causing the command to fail.
+Reference number: 36650
+
+Areas affected: Import PCAD files
+Symptoms: The File Import CAD Data command for PCAD 2004 files may 
+fail to complete for certain designs with custom apertures.
+Reference number: 36622
+
+Areas affected: Import DXF files
+Symptoms: The File Import DXF command for certain DXF files with self
+intersecting polygon outlines may fail to fill correctly.
+Reference number: 36245
+
+
+FILE EXPORT
+-------------------
+
+Areas affected: Exporting GENCAD files
+Symptoms: For certain CAM350 files with custom apertures, the File
+Export CAD Data command does not support custom apertures.
+Reference number: 34383
+
+Areas affected: Exporting CAMtek files
+Symptoms: For certain CAM350 files with mill route data, the File 
+Utilities CAMtek command does not support mill data in the drill file
+or the bitmap output. The CAMtek command also does not support NC 
+data output for negative polarity layer output.
+Reference number: 35882
+
+Areas affected: Exporting IPC-D356A Netlists
+Symptoms: For certain CAM350 files with that have aligned SMD pads
+of the same net on the top and bottom side of the design, the test 
+point side indication may be wrong in the exported IPC-D356A netlist.
+Reference number: 35385,35447,35468
+
+
+
+ANALYSIS
+-------------------
+
+Area affected: Streams Minimum Width DRC Check
+Symptoms: For certain designs, the Streams minimum width check may
+produce false errors.
+Reference number: 36775
+
+Area affected: Streams Track To Track DRC Check
+Symptoms: For certain designs, the Streams Track to Track check may
+result in different errors when performing an area check.
+Reference number: 36588
+
+Area affected: Streams Track To Track DRC Check
+Symptoms: For certain designs, the Streams Track to Track check may
+result slower performance than the old DRC Analysis command.
+Reference number: 36581
+
+Area affected: Streams Netlist Extract
+Symptoms: For certain designs, the Streams Netlist Extract execution
+may not properly handle padstack connectivity.
+Reference number: 36670
+
+
+UTILITIES
+-------------------
+
+Area affected: Netlist Extract
+Symptoms: For certain designs with complex copper areas, netlist 
+extract will fail to complete.
+Reference number: 35729
+
+Area affected: Netlist Extract
+Symptoms: For certain designs with complex copper areas, netlist 
+extract will fail to correctly merge pads to copper areas.
+Reference number: 35509
+
+Area affected: Netlist Extract
+Symptoms: For Streams Rules Check, the Netlist Extract command
+ignores the one-up boarder when run only on the board profile.
+Reference number: 35450
+
+Area affected: Netlist Extract
+Symptoms: For Streams Rules Check, the Netlist Extract command
+reports false errors for shorted pads.
+Reference number: 35449
+
+Area affected: Netlist Extract
+Symptoms: For certain designs, the Netlist Extract execution
+may not properly handle complex poured geometry.
+Reference number: 36568,36542
+
+Area affected: Convert Composite
+Symptoms: For certain designs with small arcs, the Convert Composite
+command may generate incorrect geometry.
+Reference number: 37763,37468
+
+USER INTERFACE
+-------------------
+
+Area affected: Installation of Updates
+Symptoms: When reinstalling CAM350 or installing a CAM350 update, the
+CAM350 INI file and default startup file CAM350.CAM are not retained.
+Reference number: 36753
+
+
+
+
+
+*** BUILD 187 ****
+
+FILE IMPORT
+-------------------
+
+Areas affected: Importing Gerber files
+Symptoms: For certain files with complex arc definitions, the File
+Import Gerber data command will create circles for small arcs.
+Reference number: 34158,34045
+
+Areas affected: Importing Gerber files
+Symptoms: For certain files with complex cutline polygon definitions,
+the File Import Gerber data command will fail to complete or not fill
+polygons properly.
+Reference number: 34601,34716
+
+Areas affected: Importing ODB++ files
+Symptoms: For certain ODB++ files from Mentor Graphics Expedition PCB
+Design systems, the File Import ODB++ command may drop pads on import.
+Reference number: 34133
+
+Areas affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with same size plated and
+nonplated drills, the File Import ODB++ command may group
+drills incorrectly in the NC Drill tables.
+Reference number: 34400
+
+Areas affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with commas in the device names,
+the File Import ODB++ command fails to complete.
+Reference number: 34729
+
+Areas affected: Importing Barco DPF files
+Symptoms: For certain files with Barco intrinsic keywords, the 
+File Import Gerber data command may generate erroneous syntax
+warnings.
+Reference number: 33731
+
+Areas affected: Auto Importing Allegro Drill files
+Symptoms: For certain Allegro NC Drill files, the File Import
+Auto Import command will fail to correctly parse drill tools.
+Reference number: 34086,32936
+
+Areas affected: Importing GENCAD files
+Symptoms: For certain GENCAD files that have nets with no pins,
+the File Import CAD Data data command does not complete and displays
+no warning messages.
+Reference number: 34729
+
+FILE EXPORT
+-------------------
+
+Areas affected: Exporting Panel Drill Data
+Symptoms: For certain designs with NC origin different from the 
+Panel Origin, the File Export Drill data command may not offset
+all Panel NC data.
+Reference number: 33954,27637
+
+EDIT
+-------------------
+
+Area affected: Delete and Undo commands
+Symptoms: For certain designs, deleting nets and executing the
+UNDO command may fail to complete.
+Reference number: 33833
+
+UTILITIES
+-------------------
+
+Areas affected: Convert Composite
+Symptoms: For certain files with circular voids, the Convert 
+Composite command will lose precision for the void conversion
+near the limits of CAM350 database precision.
+Reference number: 32791
+
+Areas affected: Convert Composite
+Symptoms: For certain files with composites where the first layer 
+is a clear layer, the Convert Composite command will fail to 
+complete.
+Reference number: 34060,32756
+
+Area Affected: Netlist Extract
+Symptom: For certain designs using zero size apertures or small
+arcs, the netlist extract command will not report the area of 
+problem and may not complete.
+Reference number: 33767, 34171
+
+Areas affected: Draw To Flash
+Symptoms: For certain files stroked polygon fills, the Draw To 
+Flash Any Angle command may fail to complete.
+Reference number: 34600
+
+
+ANALYSIS
+-------------------
+
+Area affected: Analysis DRC Checks
+Symptoms: For large designs, DRC checks may fail to complete with
+"Out of Memory" warning messages.
+Reference number: 33832
+
+PANEL EDITOR
+-------------------
+
+Area affected: Panel Setup
+Symptoms: When using setup to define a panel with symbol offset 
+fields are disabled if Center justification is selected for the
+symbol placement.
+Reference number: 33245
+
+
+USER INTERFACE
+-------------------
+
+Area affected: CAD Import and Export Interface Dialogs
+Symptoms: The PCAD Import and Export interface option in the CAD 
+interface dialogs is enabled when no support exists in the 
+current license file.
+Reference number: 33820
+
+Area affected: Explode Flatten Panel Command
+Symptoms: In the Panel Editor for the Edit Change Explode Flatten
+Panel command, if the user answers No to the initial dialog prompt,
+then the Flatten Panel command will no longer display the initial 
+dialog and not permit Flatten Panel command execution.
+Reference number: 32052
+
+
+
+*** BUILD 181 ****
+
+
+FILE IMPORT
+-------------------
+
+Areas affected: Importing Gerber files
+Symptoms: For certain files with complex polygon structures, the File
+Import Gerber data command will create improper voids.
+Reference number: 31419
+
+Areas affected: Importing Gerber files
+Symptoms: For certain files with complex arc definitions, the File
+Import Gerber data command will create circles for small arcs.
+Reference number: 27753
+
+Areas affected: Importing ODB++ files
+Symptoms: For certain files with symbol names that are similar to 
+intrinsic aperture names, the File Import ODB++ command will create
+oversized pads on import.
+Reference number: 32125
+
+FILE EXPORT
+-------------------
+
+Areas affected: Exporting DXF files
+Symptoms: For certain files with complex arc definitions, the File
+Export DXF command fails to complete.
+Reference number: 32368
+
+
+*** BUILD 172 ****
+
+
+FILE IMPORT
+-------------------
+
+Areas affected: Importing Gerber files
+Symptoms: For Gerber files with low precision and arc definitions that 
+fall off grid, the Import Gerber data command may not represent polygon
+arcs correctly.
+Reference number: 26664
+
+Areas affected: Importing Allegro Drill Data files
+Symptoms: For Allegro drill files created using the latest version of 
+the Allegro PCB CAD system, tools are not recognized in the drill file 
+header.
+Reference number: 24981
+
+Areas affected: PADS CAD Import command
+Symptoms: PADS import does not properly mirror custom apertures that
+are made of copper polygons with voids.
+Reference number: 29476
+
+Areas affected: Importing DXF files
+Symptoms: DXF import for certain databases without EXTMIN and EXTMAX
+results in unjoin line segments.
+Reference number: 22062
+
+Area affected: Importing DXF files
+Symptoms: For DXF files with REGION and 3DFACE constructs, the
+File Import DXF command drops unsupported graphics.
+Reference number: 18456
+
+Areas affected: PCAD CAD Import command
+Symptoms: PCAD 2004 import does not autogenerate the pads for
+solder mask and paste mask layers.
+Reference number: 24262
+
+Areas affected: Auto Import command
+Symptoms: During Auto import if you set the unit preference to 
+metric, then the Finish operation will not interpret the unit 
+preference correctly, while the Next operation will.
+Reference number: 27358
+
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with SMT pads that are conincidental
+with vias, the File Import ODB++ command fails to complete.
+Reference number: 30769
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with split planes, the File 
+Import ODB++ command fails to complete.
+Reference number: 30548
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files, the File Import ODB++ 
+command may import extra pads.
+Reference number: 29704
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with parts with same named pins,
+the File Import ODB++ command does not import all pads.
+Reference number: 29477
+
+Area affected: Importing ODB++ files
+Symptoms: For ODB++ files with metric drill sizes which are created
+by CAM350 ODB++ export, the File Import ODB++ command may drop drill
+hits on reimport.
+Reference number: 28580
+
+
+FILE EXPORT
+-------------------
+
+Areas affected: Exporting Drill Data
+Symptoms: For certain designs with NC origin and data extents near 
+the world limits of CAM350, the File Export Drill data command may
+drop some drill hits for "0,0" origin output mode.
+Reference number: 28841
+
+Areas affected: Exporting Drill Data
+Symptoms: Changing the drill file extensions does not change the
+default extensions for the File Export Drill Data command.
+Reference number: 27034
+
+Areas affected: Exporting Gerber Data
+Symptoms: For certain designs error layers generated by the Min Gap
+Analysis command, the File Export Gerber command may generate 
+oversized lines because no DCode is specified.
+Reference number: 31056
+
+Area affected: Exporting netlist
+Symptoms: For certain design files with complex poured polygons, the File
+Export command will execute slowly when exporting netlist files.
+Reference number: 28395
+
+
+FILE PRINT
+-------------------
+
+Area affected: Printing PDF files
+Symptoms: For certain design files, the File Print command will 
+output incorrect line widths for the first page of multiple page
+PDF output file.
+Reference number: 21989,27148,27934,29885
+
+
+
+PANEL EDITOR
+-------------------
+
+Area affected: Explode Panel Data
+Symptoms: The explode command that flattens panel data should support
+an option for keeping the step and repeat data for stepped images.
+Reference number: 24803
+
+UTILITIES
+-------------------
+
+Area Affected: Draw To Raster
+Symptom: For certain designs using square apertures for drawn lines,
+the Draw To Raster command may fail to correctly convert to raster.
+Reference number: 30458
+
+Area Affected: Netlist Extract
+Symptom: For certain designs using square apertures for drawn lines
+or complex polys, the netlist extract command may not complete.
+Reference number: 30457, 30533
+
+Area Affected: Netlist Extract
+Symptom: For designs with saved DRC errors that refer to net names, 
+netlist extract can invalidate the DRC error references to nets.
+Reference: 27956
+
+Area Affected: Netlist Extract
+Symptom: For certain designs with drills and pads not aligned in 
+padstacks, nets may not be extracted correctly.
+Reference number: 27894, 28977, 30469
+
+Area affected: Netlist Extract
+Symptoms: For certain designs with complex copper areas that are 
+filled with stroked lines, netlist extract will fail to complete.
+Reference number: 23216,27444,27896,28816
+
+Area Affected: Convert Composite Layer
+Symptom: The convert composite layer command does not retain as many 
+traces compared to the composite to layer command.
+Reference number: 29393, 27829
+
+Area Affected: Convert Composite Layer
+Symptom: For certain designs with small unimportant gaps between 
+polygons, convert composite will not properly merge reasonably
+close polygons.
+Reference number: 31205
+
+Area affected: Remove Isolated Pads
+Symptoms: For certain designs with oblong data, the Remove Isolated 
+Pads command will remove connected pads.
+Reference number: 27016
+
+
+
+ANALYSIS
+-------------------
+
+Area affected: Drill to Copper DRC
+Symptoms: For designs with drills not centered on pad centers, 
+the Plated Drill to Copper check erroneously reports zero gap errors.
+Reference number: 28480
+
+Area Affected: Netlist Compare
+Symptom: For certain designs with complex polys, the Compare Netlist
+command may not complete.
+Reference number: 23552
+
+
+MACROS
+-------------------
+
+Area Affected: set_pinseq@ Macro Playback
+Symptom: The pin number argument for the set_pinseq@ macro is ignored.
+Reference number: 25367
+
+
+USER INTERFACE
+-------------------
+
+Area affected: Double Click to Open File
+Symptoms: Double clicking on a *.CAM file will open the file, but the 
+file name will be converted to 8.3 DOS naming standard.
+Reference number: 27695
+
+
+LICENSING
+-------------------
+
+Area affected: DisableEnv INI Setting
+Symptoms: The DisableEnv INI setting is ignored for FLEXlm network
+security advanced settings.
+Reference number: 27928
+
+
+
+
+*** BUILD 158 ****
+
+FILE IMPORT
+-------------------
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with components with differing
+multiple pads for SMD pin definitions, the File Import ODB++ command
+may drop SMD pads.
+Reference number: 25693
+
+Area affected: Importing DXF files
+Symptoms: For certain DXF files with arc definitions, the File Import
+DXF command may some shapes.
+Reference number: 26809,27018
+
+FILE EXPORT
+-------------------
+
+Area affected: Exporting Gerber files
+Symptoms: For certain scale factors, the extended Gerber Export dialog
+settings do not result in scaled data.
+Reference number: 27018
+
+PANEL EDITOR
+-------------------
+
+Area affected: Panel Editor
+Symptoms: For certain 8.7 panel designs, the panel editor cannot be
+entered in version 9.0.
+Reference number: 26398
+
+Area affected: File Save
+Symptoms: When using flashed pads other than in stepped images and 
+symbols in a panel, the File Save command will not save the panel 
+pads correctly.
+Reference number: 26361
+
+Area affected: Panel Create
+Symptoms: When using create to update an existing panel with anchor offset
+other than zero or angles set for image, successive create executions will
+offset NC Drill data incorrectly.
+Reference number: 26402
+
+Area affected: NC Drill Sort
+Symptoms: For certain panel designs, after sorting drills in the Panel NC 
+Editor, the File Save command may add redundant drills.
+Reference number: 26363
+
+
+CAP EDITOR
+-------------------
+
+Area affected: Negative data
+Symptoms: Custom aperture creation is incorrectly handled for apertures with
+negative data.
+Reference number: 26759
+
+
+
+USER INTERFACE
+-------------------
+
+Area affected: Dockable Coordinate Toolbar
+Symptoms: The dockable coordinate text font is larger than the control sizes
+for the coordinate toolbar.
+Reference number: 26889
+
+
+*** BUILD 156 ****
+
+FILE IMPORT
+-------------------
+
+Area affected: Importing IPCD356A files
+Symptoms: For certain CAM350 files from Allegro PCB, the File Import
+IPCD356A command will not read all through hole access points.
+Reference number: 22639,22601,22064,22008
+
+Area affected: Importing Gerber Data
+Symptoms: For certain RS274X files with long internal layer names, 
+positive and negative polarities are not properly imported by the
+File Import Gerber Data command.
+Reference number: 22264
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with components but no device
+definitions, the File Import ODB++ command will fail to complete.
+Reference number: 23159
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with redundant EDA subnet trace
+information, the File Import ODB++ command will fail to complete.
+Reference number: 22340
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with cutline polygons, the ODB++
+import command may not properly import polygon voids.
+Reference number: 22108
+
+Area affected: Importing ODB++ files
+Symptoms: For certain ODB++ files with composite negative plans, 
+the ODB++ import command fails to complete.
+Reference number: 21862
+
+Area affected: Importing PADS files
+Symptoms: For certain PCAD files, the File Import CAD Data command
+fails to complete.
+Reference number: 22114
+
+Area affected: Importing PADS Layout ASCII files
+Symptoms: For certain PADS ASCII files, the CAD Data import command 
+fails to complete.
+Reference number: 22068
+
+Area affected: Importing CAD files
+Symptoms: For certain PADS 2005 ASCII files with copper pour priorties
+defined, the import command will not complete.
+Reference number: 21837
+
+
+FILE EXPORT
+-------------------
+
+Area affected: Exporting ODB++ files
+Symptoms: For certain ODB++ files with metric drill sizes, the
+File Import ODB++ command may not output all metric tools.
+Reference number: 24241
+
+Area affected: Exporting ODB++ files
+Symptoms: For certain ODB++ files with cutline polygons, the ODB++
+export command may not properly export polygon voids.
+Reference number: 22201
+
+Area affected: Exporting IPC350 files
+Symptoms: For certain CAM350 files with long names, the File Export
+IPC350 command will not complete.
+Reference number: 21816
+
+Area affected: Exporting Mill Data
+Symptoms: For certain CAM350 files with jagged mill paths, the File 
+Export Mill Data command will export incorrect data.
+Reference number: 16632
+
+Area affected: Exporting Panel Gerber Data
+Symptoms: For panel data, the Export Panel Gerber command should support
+scaling data by type.
+Reference number: 12130
+
+Area affected: Exporting Panel Gerber Data
+Symptoms: For certain designs, venting must be reset using the Venting 
+dialog in the Panel Editor, before correct Gerber data can be exported.
+Reference number: 22081
+
+Area affected: Exporting Panel Drill Data
+Symptoms: For certain panel designs, the Export Panel Drill data command 
+fails when double hits are present in the Panel data.
+Reference number: 22063
+
+Area affected: Exporting Panel Drill Data
+Symptoms: For certain panel designs, the Export Panel Drill data command 
+for Seib & Meyer 3000 fails to create proper drill file format.
+Reference number: 22089
+
+Area affected: Exporting Circuitline Tester files
+Symptoms: For certain designs with loop nets that have no defined 
+endpoints, the Bed of Nails Editor export command for Circuitline
+will drop loop nets.
+Reference number: 22007
+
+
+EDIT
+-------------------
+
+Area affected: Explode Merged Databases
+Symptoms: For certain designs with merged databases, the Explode Merged
+Database command fails to flatten vector polygons correctly.
+Reference number: 22870
+
+Area affected: Mirror Text
+Symptoms: For text with fitted text justification, the mirror command 
+does not properly flip the fitted text.
+Reference number: 23068
+
+Area affected: Bullet Aperture Mirroring
+Symptoms: Bullet Apertures are not mirrored correctly by the 
+Edit Mirror command.
+Reference number: 22224
+
+Area affected: Explode Custom
+Symptoms: For certain designs, when attempting to explode custom apertures,
+the Edit Change Explode Custom will fail to properly add the exploded data
+to the CAM350 database.
+Reference number: 21764
+
+
+ADD COMMANDS
+-------------------
+
+Area affected: Add Vector Polygon
+Symptoms: The Add Polygon command for Vector Filled with Hatch
+Pattern will overwrite already defined DCodes in the Aperture 
+Table with any DCode that is defined in the hatch pattern.
+Reference number: 23319
+
+UTILITIES
+-------------------
+
+Area affected: Netlist Extract
+Symptoms: For certain designs with complex copper areas that are 
+filled with stroked lines, netlist extract will fail to complete.
+Reference number: 23710
+
+Area affected: Convert Composite
+Symptoms: For certain designs with complex copper areas that are 
+filled with stroked lines, Convert Composite will fail to complete.
+Reference number: 23125
+
+Area affected: Netlist Extract
+Symptoms: For certain designs with complex copper areas that are 
+filled with stroked lines, netlist extract will fail to complete.
+Reference number: 23099
+
+Area affected: Netlist Extract
+Symptoms: For certain designs with slightly offset stepped vias, netlist
+extract creates incorrect padstacks.
+Reference number: 22570
+
+Area affected: Netlist Extract
+Symptoms: For certain designs with incorrect polygon outlines, netlist 
+extract will failure to complete.
+Reference number: 22514
+
+Area affected: Draw To Raster
+Symptoms: Polygon conversion from Draw to Raster fails for certain designs.
+Reference number: 14565, 17698, 19042, 22188
+
+
+
+ANALYSIS
+-------------------
+
+Area affected: Pinholes DFF check
+Symptoms: The Pinholes check is not finding errors that were found in
+CAM350 version 8.7.
+Reference number: 24594
+
+Area affected: Minimum Gap Check
+Symptoms: The Minimum Gap check does find errors that were found in
+CAM350 version 8.7.
+Reference number: 23885
+
+Area affected: Netlist Compare Check
+Symptoms: For IPC netlists where the "P" parameter is used to specify 
+net names, net name mapping is incorrect for imported external net names.
+Reference number: 23551
+
+Area affected: Solder Mask to Track
+Symptoms: The Analysis Solder Mask to Track DRC check may detect 
+certain false errors for same net copper clearances.
+Reference number: 23270
+
+Area affected: Plated Drill to Copper
+Symptoms: The Analysis Plated Drill to Copper DRC check may detect 
+certain false errors for thermal reliefs on negative planes.
+Reference number: 22978
+
+Area affected: Isolated Thermal Check
+Symptoms: The Analysis Isolated Thermal DRC check may detect 
+certain false errors for thermal reliefs on negative planes.
+Reference number: 23232
+
+Area affected: DRC Pad to Pad
+Symptoms: The Analysis Pad to Pad DRC check may miss certain errors when
+windowing different areas for large designs.
+Reference number: 22572
+
+Area affected: Minimum Gap
+Symptoms: For certain designs with teardrop segments, the Minimum Gap DFF
+command may detect false errors.
+Reference number: 22559
+
+Area affected: DRC Clearance Checks
+Symptoms: For certain designs, the current window changes the number of defects
+that are reported.
+Reference number: 22572
+
+Area affected: Minimum Gap Check
+Symptoms: The Minimum Gap DFF check generates false errors at teardrop segments
+for certains designs.
+Reference number: 22559
+
+Area affected: Compare Netlist
+Symptoms: Allegro IPC netlist soldermask access information needs to be specially
+handled for File > Import > IPC netlist command.
+Reference number: 22008
+
+Area affected: External Netlist
+Symptoms: The option should be supported to create the reference External
+netlist from the extracted CAM netlist.
+Reference number: 20849
+
+Area affected: Compare Netlist
+Symptoms: Terminology change from "No CAM Net at Point" to "Extra" and 
+from "No Hit on CAM net" to "Missing".
+Reference number: 20850
+
+Area affected: Streams Rules Check
+Symptoms: Customer would like to mark particular DRC failures as ignore, so that
+they don't show again in successive runs.
+Reference number: 19048
+
+
+
+PANEL EDITOR
+-------------------
+
+Area affected: Panel Create
+Symptoms: When using create to update an existing panel with anchor offset
+other than zero or angles set for image, successive create executions will
+offset panel images incorrectly.
+Reference number: 24676
+
+Area affected: Line Change Fillet
+Symptoms: The Edit Line Change Fillet command in the Panel Editor creates
+data that is visible in the CAM Editor.
+Reference number: 22336
+
+Area affected: Venting
+Symptoms: When attempting to use four rectangular keepouts to create a 
+border of venting keepouts around the edge of a panel, the vents are
+not properly filled inside the keepouts.
+Reference number: 22353
+
+Area affected: Panel Create
+Symptoms: When using create to update an existing panel or loading a redundant 
+setup file (*.PAN), redundant data is defined or added to the panel setup and
+recreated panel.
+Reference number: 14214
+
+Area affected: Venting
+Symptoms: Dot venting with for negative vents does not have support for 
+prohibiting partial dots.
+Reference number: 14740
+
+Area affected: Venting
+Symptoms: Negative vents are not properly exploded when panel data is 
+flattened.
+Reference number: 19109
+
+Area affected: Venting
+Symptoms: Exploding Dot and Hatch venting in general does not match the original
+venting in the Panel Editor.
+Reference number: 14741
+
+Area affected: Venting
+Symptoms: Symbol clearance is only retangular. Symbol clearance should be 
+general polygon shapes.
+Reference number: 15784
+
+Area affected: Reporting
+Symptoms: The Info Report NC Drill command does not report drill count for 
+stepped images on the panel.
+Reference number: 22083
+
+Area affected: Set Origin
+Symptoms: For certain designs with drills added in the NC Editor, the Edit Change
+Panel Space Origin command does not adjust panel drills outside of symbols and images.
+Reference number: 22082
+
+TABLES
+-------------------
+
+Area affected: NC Tool Table
+Symptoms: After modifying the plated / unplated status for tools in a tool
+table, the File > Save command does not save the updated plated status for
+the tool tables to the design file.
+Reference number: 23548
+
+GUI
+-------------------
+
+Area affected: Dashboard Toolbar Visibility
+Symptoms: When the Dashboard toolbar is turned off and the CAM file is
+saved, the reloaded file cannot properly display the dashboard toolbar.
+Reference number: 24133
+
+Area affected: Layer Toolbar
+Symptoms: When the Layer toolbar is sized so that the scroll bars appear,
+then the layer display in the toolbar may become offset.
+Reference number: 24037
+
+Area affected: License Bundle Selection Dialog
+Symptoms: When more than one CAM350 license bundle is selectable,
+the CAM350 license dialog does not properly display the choices.
+Reference number: 23090
+
+Area affected: New Menu command
+Symptoms: Commands cannot be added to a new menu.
+Reference number: 16743
+
+Area affected: Coordinate Bar
+Symptoms: Coordinate bar should be dockable and popup.
+Reference number: 19047
+
+
+SETTINGS
+-------------------
+
+Area affected: External Netlist
+Symptoms: The View External Netlist options should be saved with the design
+when setting color and shapes for external net points.
+Reference number: 19050
+
+QUERY
+-------------------
+
+Area affected: Query Padstack
+Symptoms: Selected padstacks are not highlighted when they are selected in
+the Query Padstack command.
+Reference number: 15201
+
+INSTALLATION
+-------------------
+
+Area affected: Default Symbol Library Path
+Symptoms: The default Symbol libary path should be set to ...\Symbol.
+Reference number: 17078
+

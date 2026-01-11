@@ -1,0 +1,14 @@
+NAME æ∆≈•≈ÿ_18
+FILE_EXTENSION 18
+
+VERSION 1
+UNIT MM
+
+# Shape definitions:
+S_ROUND        Circle
+S_SQUARE       Square
+
+# Line formats:
+FMT_ROUND      D$dcode $shape $xsize  $skipe
+FMT_SQUARE     D$dcode $shape $xsize  $skipe
+

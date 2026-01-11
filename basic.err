@@ -1,0 +1,5 @@
+ERROR (45): On line 1 of c:\act_60\scr(main)\work.scr
+Description: "File not found"
+
+Line 1:
+macro_play "reference_selection.scr"

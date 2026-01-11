@@ -1,0 +1,215 @@
+;;== Slot to Pth
+!include "c:\act_60\scr(main)\inithal_file_load.scr"
+!include "c:\act_60\scr(main)\company_file_load.scr"
+!include "C:\ACT_60\Scr(main)\drl_tag.scr"
+!include "c:\act_60\scr(main)\inithalize.scr"
+
+view_SuppressGrphcs@ 1
+!include "c:\act_60\scr(main)\dbname.scr"
+!include "c:\act_60\scr(main)\cam_info_load.scr"
+!include "c:\act_60\scr(main)\layermax.scr"
+!include "c:\act_60\scr(main)\board_attrib.scr"
+!include "c:\act_60\scr(main)\layup_dim.scr"
+!include "c:\act_60\scr(main)\layer_control.scr"
+!include "c:\act_60\scr(main)\cam_info_create.scr"
+!include "c:\act_60\scr(main)\gnd_info_load.scr"
+!include "c:\act_60\scr(main)\gnd_info_create.scr"
+
+!include "c:\act_60\scr(main)\erase_nth_outline_dim.scr"
+
+;;== Check work area
+setlayer@ out_layer%
+layer_alloff@ 1
+
+pcb_xmin# = visminx! - 10
+pcb_ymin# = visminy! - 10
+pcb_xmax# = vismaxx! + 10
+pcb_ymax# = vismaxy! + 10
+
+;;== Table reading
+if drill_layer% <> 1000 then
+	util_nced@ 
+	setlayer@ drill_layer%
+	layer_alloff@ 1
+	
+	drill_table% = tooltable!
+	drill_ref_max% = highesttoolref!
+	
+	!include "C:\ACT_60\Scr(main)\drl_info.scr"
+
+	temp_drill_layer% = blanklayer!
+	edit_layer@ temp_drill_layer%,-1,-1,21,0,"temp"
+	nc_assign_tool_table_to_layer@ temp_drill_layer%,drill_table%
+
+	for i% = 1 to drill_ref_max%
+		setlayer@ drill_layer%
+		layer_alloff@ 1
+		set_drill_tool@ i%
+		j% = toolnum!
+
+		if drill_pth$(j%) = "Y(G85)" or drill_pth$(j%) = "SY(G85)" then
+			jj$ = drill_ref%(i%)
+			edit_move@
+				setbydcode@ ""
+				setbytoolref@ jj$
+				setbytabid@ ""
+				edit_selectall2@
+				movetolayer@ temp_drill_layer%
+			copy_to_layer@
+			back@
+		end if
+	next
+	
+	setlayer@ temp_drill_layer%
+	layer_alloff@ 1
+	
+	slot_2_pth_work% = 0
+	if layerblank! = 0 then
+		slot_2_pth_work% = 1
+	end if
+
+	if slot_2_pth_work% = 1 then
+		temp_layer% = blanklayer!
+		edit_layer@ temp_layer%,-1,-1,4,0,"temp_layer"
+		setlayer@ temp_layer%
+		layer_alloff@ 1
+
+		!include "c:\act_60\scr(main)\setup.scr"
+		slot_export_name$ = temp_export_dir$ + model_name$ + "_s2p"
+
+		setup_fmtype@ 1,5
+		drill_out@ temp_drill_layer%,slot_export_name$
+
+		''== Slot 좌표 얻기
+		open slot_export_name$ for input as #1
+			check_out% = 0
+
+			;;== 시작점 잡기
+			check_out% = 0
+			do
+				line input #1, input_data$
+				l1$ = left$(input_data$, 1)
+				if l1$ = "T" then
+					tool_number$ = mid$(input_data$, 2, instr(1, input_data$, "C") - 2)
+					tool_number% = tool_number$
+					nd$ = mid$(input_data$, 2, instr(1, input_data$, "C") - 2)
+					nth_dcode%(tool_number%) = mid$(input_data$, 2, instr(1, input_data$, "C") - 2)
+					ns$ = mid$(input_data$, instr(1, input_data$, "C") + 1, 6)
+					nth_size#(tool_number%) = mid$(input_data$, instr(1, input_data$, "C") + 1, 6)
+				end if
+		
+				if input_data$ = "%" then
+					check_out% = 1
+				end if
+			loop until check_out% = 1
+		
+			var_decimal% = 3
+		
+			;;== 좌표데이터
+			current_tcode% = 0
+			do
+				print_msg "Analyze dcode & Coordinate"
+				first_coordnate$ = ""
+				is_code$ = ""
+		
+				line input #1, input_data$
+				l1$ = left$ (input_data$, 1)
+		
+				;;== tool code
+				if l1$ = "T" and input_data$ <> "T00" then
+					current_tcode% = mid$(input_data$, 2, 3)
+					if nth_size#(current_tcode%) <> 0 then
+						current_dcode# = nth_size#(current_tcode%)
+						current_dcode% = blankdcode!
+						edit_aperture@ current_dcode%,1,current_dcode#,current_dcode#,current_dcode%,""
+						is_code$ = "tool"
+					else
+						print "Bug : current_dcode# Not Defined!!!"
+					end if
+				end if
+				if input_data$ = "T00" or input_data$ = "M30" then
+					is_code$ = "exit"
+				end if
+
+				;;== slot code
+				if instr(1, input_data$, "G85") <> 0 then
+					is_code$ = "g85"
+					f_coord$ = left$(input_data$, instr(1, input_data$, "G85") - 1)
+					s_coord$ = right$(input_data$, len(input_data$) - (instr(1, input_data$, "G85") + 2))
+
+					;;== p1
+					p1_x_start% = instr(1, f_coord$, "X") + 1
+					p1_x_end% = instr(p1_x_start%, f_coord$, "Y") - 1 
+					p1_x$ = mid$ (f_coord$, p1_x_start%, p1_x_end% - p1_x_start% + 1)
+		
+					p1_x# = val(p1_x$)
+					p1_x# = p1_x# / (10 ^ var_decimal%)
+
+					p1_y$ = right$(f_coord$, len(f_coord$) - (instr(1, f_coord$, "Y")))
+					p1_y# = val(p1_y$)
+					p1_y# = p1_y# / (10 ^ var_decimal%)
+		
+					;;== p2
+					p2_x_start% = instr(1, s_coord$, "X") + 1
+					p2_x_end% = instr(p2_x_start%, s_coord$, "Y") - 1 
+
+					p2_x$ = mid$ (s_coord$, p2_x_start%, p2_x_end% - p2_x_start% + 1)
+		
+					p2_x# = val(p2_x$)
+					p2_x# = p2_x# / (10 ^ var_decimal%)
+		
+					p2_y$ = right$(s_coord$, len(s_coord$) - (instr(1, s_coord$, "Y")))
+					p2_y# = val(p2_y$)
+					p2_y# = p2_y# / (10 ^ var_decimal%)
+
+					slot_center_x# = (p1_x# + p2_x#) / 2
+					slot_center_y# = (p1_y# + p2_y#) / 2
+
+					;;== flash로 넣은 후 F_2_d 처리
+					setdcode@ current_dcode%
+					add_flash@
+						axy@ slot_center_x#, slot_center_y#
+					back@
+				end if
+				
+				if is_code$ <> "g85" and is_code$ <> "tool" and is_code$ <> "exit" then
+					f_coord$ = input_data$
+					;;== p1
+					p1_x_start% = instr(1, f_coord$, "X") + 1
+					p1_x_end% = instr(p1_x_start%, f_coord$, "Y") - 1 
+					p1_x$ = mid$ (f_coord$, p1_x_start%, p1_x_end% - p1_x_start% + 1)
+		
+					p1_x# = val(p1_x$)
+					p1_x# = p1_x# / (10 ^ var_decimal%)
+
+					p1_y$ = right$(f_coord$, len(f_coord$) - (instr(1, f_coord$, "Y")))
+					p1_y# = val(p1_y$)
+					p1_y# = p1_y# / (10 ^ var_decimal%)					
+
+					;;== flash로 넣은 후 F_2_d 처리
+					setdcode@ current_dcode%
+					add_flash@
+						axy@ p1_x#, p1_y#
+					back@
+				end if
+			loop until input_data$ = "T00" or input_data$ = "M30"
+		close #1
+		
+		if fileexists (nth_output_file$) then
+			kill slot_export_name$
+		end if
+
+		setlayer@ temp_layer%
+		layer_alloff@ 1
+		nc_gerber_to_drill@ temp_layer%,drill_Layer%,drill_table%,1,1,""
+		back@
+
+		setlayer@ drill_layer%
+		layer_alloff@ 1
+
+		edit_removelyr@ temp_layer%
+		edit_removelyr@ temp_drill_layer%
+	end if
+end if
+
+view_SuppressGrphcs@ 0

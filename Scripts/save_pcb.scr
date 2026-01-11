@@ -1,0 +1,42 @@
+;;==== save pcb
+aptable_compress@
+update_dcodebar@
+check_mg_pt$ = db_dir$ + "checking_point.pcb"
+net_workfile$ = db_dir$ + "net_compare_work.pcb"
+merged_net_workfile$ = db_dir$ + "mg_net_work.pcb"
+
+if working$ = "work_normal_net" then
+	setlayer@ out_layer%
+	layer_alloff@ 1
+	setsaveasfile@ dbname!
+elseif working$ = "org_normal_net" then
+	setlayer@ out_layer%
+	layer_alloff@ 1
+	setsaveasfile@ dbname!
+elseif working$ = "layer_pcb_work" or working$ = "layer_pcb_one_work" then
+	layer_pcb$ = db_dir$ + layer$ + ".pcb"
+	setsaveasfile@ layer_pcb$
+elseif working$ = "layer_pcb_org" or working$ = "layer_pcb_one_org" then
+	layer_pcb$ = db_dir$ + "org" + layer$ + ".pcb"
+	setsaveasfile@ layer_pcb$
+elseif working$ = "merge_pcb_work" then
+	setlayer@ out_layer%
+	layer_alloff@ 1
+	setsaveasfile@ workfile$
+elseif working$ = "merge_pcb_org" then
+	setlayer@ out_layer%
+	layer_alloff@ 1
+	setsaveasfile@ orgfile$
+elseif working$ = "error_capture" then
+	setlayer@ out_layer%
+	layer_alloff@ 1
+	setsaveasfile@ net_workfile$
+elseif working$ = "work_error_capture" then
+	setlayer@ out_layer%
+	layer_alloff@ 1
+	setsaveasfile@ merged_net_workfile$
+elseif working$ = "mg_error_capture" then
+	setlayer@ out_layer%
+	layer_alloff@ 1
+	setsaveasfile@ check_mg_pt$
+end if

@@ -1,0 +1,20 @@
+                     DownStream CAM350 9.5 license path
+
+Use for cam350 v9.5 win32 version which used flexnet 11.4, fix ECC signture and 
+    force it to default license(not test in Vista)
+
+Usage:
+copy the files(sdb400c.dll and license.dat) into cam350 v9.5 install folder
+ eg.(C:\Program Files\DownStream Technologies\CAM350 9.5)
+
+NOTE:
+1, There are no editable fields in this license file,any editing will invalidate the license 
+   and will cause cam350 run in DEMO.
+2, If you are locked into DEMO in some case, pls delete it in registor
+   [HKEY_LOCAL_MACHINE\SOFTWARE\DownStream Technologies\CAM350\9.5\Demo]
+   or import my unlock.reg to unlock...
+    
+3, Don't use it for commercial purpose.
+
+                                                            LONG
+                                                                 2007.05.04

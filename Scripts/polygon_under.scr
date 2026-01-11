@@ -1,0 +1,30 @@
+;;=== polygon under size
+setlayer@ layer%
+layer_alloff@ 1
+
+temp_layer% = highestlayer! + 1
+util_over_under@
+	set_over_under@ layer%,temp_layer%,signal_min_width#,1,0
+	seteditflash@ 0
+	gen_selectall2@
+back@
+back@
+
+edit_layer@ temp_layer%,color%,color%,0,0,"temp"
+
+setlayer@ layer%
+layer_alloff@ 1
+edit_delete@
+	seteditflash@ 0
+	edit_selectall2@
+	delete_edits@ 4,1
+back@
+
+setlayer@ temp_layer%
+layer_alloff@ 1
+edit_move@
+	edit_selectall2@
+	movetolayer@ layer%
+back@
+
+edit_removelyr@ temp_layer%

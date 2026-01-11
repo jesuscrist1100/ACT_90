@@ -1,0 +1,72 @@
+;;== Drill data export
+;;== Drill layer
+if drill_layer% <> 1000 then
+	expdrl_generate_Header@ 1
+	nc_exp_drill_detect@ 0
+	nc_exp_drill_atc@ 0
+	export_XYmodal@ 1,1
+	nc_exp_drill_t00@ 1
+	expdrl_generate_Tools@ 1
+	nc_exp_drilltool_infeed@ 0
+	nc_exp_drilltool_retract@ 0
+	nc_exp_drilltool_RPMs@ 0
+	nc_exp_drilltool_MaxHits@ 0
+	setup_fmtype@ 1,5
+	setup_fmtunit@ 1,1
+	setup_fmtdigits@ 1,3,3
+	setup_fmtzero@ 1,0
+	nc_exp_drill_Exc_toolingoffset@ 0
+
+	export_name$ = db_dir$ + "drill"
+	drillPCB_out@ drill_layer%,export_name$
+end if
+
+if build_up% = 1 then
+	;;== BVH Drill layer
+	for bd% = 1 to 50
+		if bvh_drill%(bd%) <> 1000 then
+			expdrl_generate_Header@ 1
+			nc_exp_drill_detect@ 0
+			nc_exp_drill_atc@ 0
+			export_XYmodal@ 1,1
+			nc_exp_drill_t00@ 1
+			expdrl_generate_Tools@ 1
+			nc_exp_drilltool_infeed@ 0
+			nc_exp_drilltool_retract@ 0
+			nc_exp_drilltool_RPMs@ 0
+			nc_exp_drilltool_MaxHits@ 0
+			setup_fmtype@ 1,5
+			setup_fmtunit@ 1,1
+			setup_fmtdigits@ 1,3,3
+			setup_fmtzero@ 1,0
+			nc_exp_drill_Exc_toolingoffset@ 1
+
+			export_name$ = db_dir$ + bvh_drill$(bd%)
+			drillPCB_out@ bvh_drill%(bd%),export_name$
+		end if
+	next
+
+	;;== IVH Drill layer
+	for id% = inn_layer_min% to ivh_comp%
+		if ivh_drill%(id%) <> 1000 then
+			expdrl_generate_Header@ 1
+			nc_exp_drill_detect@ 0
+			nc_exp_drill_atc@ 0
+			export_XYmodal@ 1,1
+			nc_exp_drill_t00@ 1
+			expdrl_generate_Tools@ 1
+			nc_exp_drilltool_infeed@ 0
+			nc_exp_drilltool_retract@ 0
+			nc_exp_drilltool_RPMs@ 0
+			nc_exp_drilltool_MaxHits@ 0
+			setup_fmtype@ 1,5
+			setup_fmtunit@ 1,1
+			setup_fmtdigits@ 1,3,3
+			setup_fmtzero@ 1,0
+			nc_exp_drill_Exc_toolingoffset@ 0
+
+			export_name$ = db_dir$ + ivh_drill$(id%)
+			drillPCB_out@ ivh_drill%(id%),export_name$
+		end if
+	next
+end if
